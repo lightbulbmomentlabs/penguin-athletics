@@ -4,6 +4,7 @@ pillar: weight
 description: Running uses about twice the energy per minute, and in one big study it was linked to more weight loss. Walking still works, and it's easier to keep up.
 answer: Running usually has the edge for weight loss, mostly because it uses about twice as much energy per minute as brisk walking. In a study of about 47,000 walkers and runners, the same amount of exercise energy was linked to more weight loss from running, but walkers were better at keeping their habit going. The best choice is the one you'll do most weeks, ideally alongside changes in eating.
 published: 2026-11-26
+updated: 2026-11-30
 keywords: walking vs running for weight loss, is running better than walking for weight loss, walking or running to lose weight, does running burn more calories than walking, calories walking vs running per mile, brisk walking vs jogging weight loss, can you lose weight walking instead of running, running vs walking belly fat, does running make you hungrier, walking vs running calories per minute, incline walking vs running
 pose: waddler-hyped
 gary: The fastest you've moved all week was hitting "skip intro." Walk or run, just pick one.
@@ -107,7 +108,7 @@ Not quite per minute. Brisk walking at 3.5 to 3.9 mph is rated at 4.8 METs [2], 
 
 ### Is incline walking as good as running?
 
-It can come close. Walking up a 6% to 10% grade is rated at 7.0 METs, near general jogging at 7.5 METs [2][3].
+It can come close. Walking up a 6% to 10% grade is rated at 7.0 METs, near general jogging at 7.5 METs [2][3]. For the viral version, see [the 12-3-30 workout](/learn/the-12-3-30-workout-is-incline-walking-good-cardio/).
 
 ### Does running burn more belly fat?
 

@@ -6,7 +6,14 @@
   <atom:link href="https://penguinathletics.com/learn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Evidence-based guides to the health benefits of walking.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Incline walking: does it burn more calories?</title>
+    <link>https://penguinathletics.com/learn/incline-walking-does-it-burn-more-calories/</link>
+    <guid isPermaLink="true">https://penguinathletics.com/learn/incline-walking-does-it-burn-more-calories/</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Yes. In one lab study, walking up a 5% incline used about 52% more energy than flat walking at the same pace, and a 10% incline used about 113% more. For a 70 kg (154 lb) person, 30 minutes on a 6% to 10% grade works out to roughly 245 calories, compared with about 168 on flat ground at a brisk pace.</description>
+  </item>
   <item>
     <title>Does walking in your 20s and 30s pay off later?</title>
     <link>https://penguinathletics.com/learn/does-walking-in-your-20s-and-30s-pay-off-later/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://penguinathletics.com/learn/how-many-steps-a-day-do-you-need-for-heart-health/</guid>
     <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     <description>You probably don&#x27;t need 10,000. In large studies, people who took more steps had a lower risk of heart disease, with most of the benefit showing up by about 7,000 to 9,000 steps a day. In adults 60 and older, 6,000 to 9,000 steps a day was linked to a 40% to 50% lower risk of heart disease than about 2,000 steps.</description>
-  </item>
-  <item>
-    <title>Does walking lower blood pressure?</title>
-    <link>https://penguinathletics.com/learn/does-walking-lower-blood-pressure/</link>
-    <guid isPermaLink="true">https://penguinathletics.com/learn/does-walking-lower-blood-pressure/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-    <description>Yes. A large Cochrane review of 73 trials found that regular walking lowered systolic blood pressure (the top number) by about 4 mmHg on average. Most of the walking programs in those trials averaged around 150 minutes of moderate walking a week for a few months.</description>
   </item>
 </channel>
 </rss>

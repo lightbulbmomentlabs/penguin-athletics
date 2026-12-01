@@ -4,6 +4,7 @@ pillar: basics
 description: Start with a few minutes a day, tie it to something you already do, and build slowly. Some activity beats none, and short walks count.
 answer: Start smaller than you think you need to, like a 5 to 10 minute walk tied to something you already do every day, and add a few minutes each week. Health guidelines say some activity is better than none and short walks count. New habits took about 66 days on average to feel automatic in one study, so aim for consistency, not intensity.
 published: 2026-11-06
+updated: 2026-11-28
 keywords: how to start walking when you hate exercise, walking for beginners, how to start exercising when you hate it, how to make walking a habit, beginner walking plan, 4 week walking plan, how to enjoy walking, do short walks count, how long to form an exercise habit, do step counters help you walk more, walking for lazy people, easy way to start exercising
 pose: couch-slumped
 gary: The couch isn't your friend. It's a very comfortable hostage situation.
@@ -51,7 +52,7 @@ Habits form when you repeat an action in the same situation, until the situation
 
 Their advice is simple: pick a time and place you run into every day, and do the action every time you get there [5]. A cue inside a routine you already have works well, like "after breakfast" or "when I get home from work" [5].
 
-The CDC also suggests writing activity on your calendar so it becomes a regular part of your schedule [6].
+The CDC also suggests writing activity on your calendar so it becomes a regular part of your schedule [6]. For more on making it last past the first few weeks, see [how to build a walking habit that sticks](/learn/how-to-build-a-walking-habit-that-sticks/).
 
 ## How can you make walking less miserable?
 

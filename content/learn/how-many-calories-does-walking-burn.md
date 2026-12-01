@@ -4,7 +4,7 @@ pillar: weight
 description: A 30-minute brisk walk uses roughly 140 to 240 calories, depending mostly on your body weight, pace, and hills. Every number is an estimate.
 answer: A 30-minute brisk walk uses roughly 140 to 240 calories for most adults, and in one study, walking a mile used about 90 to 110 calories. The biggest factors are your body weight, your pace, and whether you're going uphill. Every calorie number, including the one on your watch, is an estimate, so treat it as a rough guide.
 published: 2026-11-07
-updated: 2026-11-26
+updated: 2026-12-01
 keywords: how many calories does walking burn, calories burned walking, calories burned walking 30 minutes, calories burned walking a mile, calories burned walking per hour, brisk walking calories, walking uphill calories, incline walking calories, walking calories calculator, are fitness tracker calories accurate, walking vs running calories, METs walking
 pose: waddler-hyped
 gary: Your smartwatch is guessing your calories. Your couch is guessing you won't get up. Only one of them is right so far.
@@ -66,7 +66,7 @@ One more detail: those totals include the energy you'd use anyway just by being 
 
 Hills make a big difference. On the Compendium's list, walking up a 1% to 5% grade at a moderate-to-brisk pace is rated at **5.3 METs** [2]. On a 6% to 10% grade, it jumps to **7.0 METs** [2]. That's more than double an easy stroll on flat ground.
 
-For a 70 kg person, 30 minutes on that steeper grade works out to roughly 245 calories [1][2]. A hilly route or a treadmill incline is the easiest way to make the same amount of time count for more.
+For a 70 kg person, 30 minutes on that steeper grade works out to roughly 245 calories [1][2]. A hilly route or a treadmill incline is the easiest way to make the same amount of time count for more. For a closer look at grades, handrails, and the 12-3-30, see [does incline walking burn more calories?](/learn/incline-walking-does-it-burn-more-calories/)
 
 Carrying a load adds energy too. The Compendium rates walking with a 21 to 40 pound load up a 3% to 10% grade at **7.5 METs** [2].
 

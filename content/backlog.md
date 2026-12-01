@@ -38,10 +38,10 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [x] is-brisk-walking-enough-cardio | heart | Is brisk walking enough cardio?
 - [x] walking-vs-running-for-weight-loss | weight | Walking vs running for weight loss
 - [x] does-walking-in-your-20s-and-30s-pay-off-later | longevity | Does walking in your 20s and 30s pay off later?
-- [ ] how-to-build-a-walking-habit-that-sticks | basics | How to build a walking habit that sticks
-- [ ] can-walking-ease-pms-mood-swings | mind | Can walking ease PMS mood swings?
-- [ ] the-12-3-30-workout-is-incline-walking-good-cardio | heart | The 12-3-30 workout: is incline walking good cardio?
-- [ ] incline-walking-does-it-burn-more-calories | weight | Incline walking: does it burn more calories?
+- [x] how-to-build-a-walking-habit-that-sticks | basics | How to build a walking habit that sticks
+- [x] can-walking-ease-pms-mood-swings | mind | Can walking ease PMS mood swings?
+- [x] the-12-3-30-workout-is-incline-walking-good-cardio | heart | The 12-3-30 workout: is incline walking good cardio?
+- [x] incline-walking-does-it-burn-more-calories | weight | Incline walking: does it burn more calories?
 - [ ] walking-and-bone-density-in-women | longevity | Walking and bone density in women
 - [ ] walking-pad-at-your-desk-is-it-worth-it | basics | Walking pad at your desk: is it worth it?
 - [ ] walking-for-burnout-recovery | mind | Walking for burnout recovery

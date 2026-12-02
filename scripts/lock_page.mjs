@@ -9,10 +9,12 @@
 // into blob URLs before playing them (iOS Safari won't play a data: video).
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
-import { webcrypto as crypto } from "node:crypto";
+import { webcrypto as crypto, createHash } from "node:crypto";
 
 const [src, out, title = "Private"] = process.argv.slice(2);
 const password = process.env.LOCK_PASSWORD;
+// Same ?v= stamp as scripts/css_version.py, so the stylesheet is never served stale.
+const cssHref = "/assets/css/site.css?v=" + createHash("md5").update(readFileSync(new URL("../public/assets/css/site.css", import.meta.url))).digest("hex").slice(0, 8);
 // LOCK_SITE=1 wraps the password screen in the site's own header, footer and stylesheet.
 const siteChrome = process.env.LOCK_SITE === "1";
 const chromeFrom = readFileSync(new URL("../public/creators/index.html", import.meta.url), "utf8").replace(/ aria-current="page"/g, "");
@@ -42,6 +44,7 @@ html = html.replace(/(["'])shots\/([\w-]+)\.(jpg|mp4)\1/g, (_, q, name, ext) => 
   return q + shots[key] + q;
 });
 if (html === before) throw new Error("No shots/ references were rewritten; check the source page.");
+html = html.replace(/\/assets\/css\/site\.css(\?v=\w+)?"/g, cssHref + '"');
 const images = Object.fromEntries(Object.entries(shots).filter(([k]) => !k.endsWith(".mp4")));
 html = html.replace("<head>", `<head>\n<script>window.__SHOTS=${JSON.stringify(images)};</script>`);
 
@@ -64,7 +67,7 @@ const page = `<!DOCTYPE html>
 <meta name="description" content="A private page. Password required.">
 <title>${title}</title>${siteChrome ? `
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="stylesheet" href="/assets/css/site.css">` : ""}
+<link rel="stylesheet" href="${cssHref}">` : ""}
 <style>
 :root { --g-bg: #fff5e0; --g-card: #ffffff; --g-ink: #1c2440; --g-muted: #5b6380; --g-accent: #c8382c; --g-line: #e8dcc4; }
 @media (prefers-color-scheme: dark) { :root:not(:has(body.site)) { --g-bg: #0f1429; --g-card: #1c2440; --g-ink: #fff5e0; --g-muted: #b9bfd3; --g-accent: #ff8a7d; --g-line: #2e3858; } }

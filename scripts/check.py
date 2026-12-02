@@ -433,6 +433,17 @@ def check_assets(errors):
         errors.append(f"{js.relative_to(SITE)}: no JavaScript files allowed")
 
 
+def check_css_version(errors):
+    """Every page must link site.css with the current ?v= hash, so a CSS change is never served stale."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from css_version import css_href
+    want = css_href()
+    for page in sorted(SITE.rglob("*.html")):
+        for href in re.findall(r'href="(/assets/css/site\.css[^"]*)"', page.read_text(encoding="utf-8")):
+            if href != want:
+                errors.append(f"{page.relative_to(SITE)}: links {href}, run python3 scripts/css_version.py")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--only", action="append", help="page path inside public/")
@@ -449,6 +460,7 @@ def main():
     check_crawl_files(errors)
     check_learn(errors)
     check_assets(errors)
+    check_css_version(errors)
 
     for w in warnings:
         print("warn:", w)

@@ -7,6 +7,10 @@
 Output is deterministic, so a rebuild with no source changes changes nothing.
 """
 import argparse
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from css_version import css_href  # noqa: E402
 import datetime as dt
 import json
 import math
@@ -147,7 +151,7 @@ def head(title, description, path, keywords, image, image_alt, graph, og_type="a
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="{css_href()}">
   <meta property="og:type" content="{og_type}">
   <meta property="og:site_name" content="Penguin Athletics">
   <meta property="og:locale" content="en_US">

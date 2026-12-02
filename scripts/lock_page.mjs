@@ -13,6 +13,11 @@ import { webcrypto as crypto } from "node:crypto";
 
 const [src, out, title = "Private"] = process.argv.slice(2);
 const password = process.env.LOCK_PASSWORD;
+// LOCK_SITE=1 wraps the password screen in the site's own header, footer and stylesheet.
+const siteChrome = process.env.LOCK_SITE === "1";
+const chromeFrom = readFileSync(new URL("../public/creators/index.html", import.meta.url), "utf8").replace(/ aria-current="page"/g, "");
+const siteHeader = siteChrome ? chromeFrom.match(/<header class="site-header">[\s\S]*?<\/header>/)[0] : "";
+const siteFooter = siteChrome ? chromeFrom.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)[0] : "";
 if (!src || !out || !password) {
   console.error('Usage: LOCK_PASSWORD=... node scripts/lock_page.mjs <source-folder> <output.html> "<title>"');
   process.exit(1);
@@ -57,26 +62,32 @@ const page = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="description" content="A private page. Password required.">
-<title>${title}</title>
+<title>${title}</title>${siteChrome ? `
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="stylesheet" href="/assets/css/site.css">` : ""}
 <style>
-:root { --bg: #fff5e0; --card: #ffffff; --ink: #1c2440; --muted: #5b6380; --accent: #c8382c; --line: #e8dcc4; }
-@media (prefers-color-scheme: dark) { :root { --bg: #0f1429; --card: #1c2440; --ink: #fff5e0; --muted: #b9bfd3; --accent: #ff8a7d; --line: #2e3858; } }
+:root { --g-bg: #fff5e0; --g-card: #ffffff; --g-ink: #1c2440; --g-muted: #5b6380; --g-accent: #c8382c; --g-line: #e8dcc4; }
+@media (prefers-color-scheme: dark) { :root:not(:has(body.site)) { --g-bg: #0f1429; --g-card: #1c2440; --g-ink: #fff5e0; --g-muted: #b9bfd3; --g-accent: #ff8a7d; --g-line: #2e3858; } }
 * { box-sizing: border-box; }
-body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); color: var(--ink);
+body:not(.site) { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: var(--g-bg); color: var(--g-ink);
   font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-main { width: 100%; max-width: 380px; padding: 28px; border-radius: 24px; background: var(--card); box-shadow: 0 10px 0 rgba(15, 20, 41, 0.12); }
-h1 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.2; }
-p { margin: 0 0 20px; color: var(--muted); }
-label { display: block; margin-bottom: 6px; font-weight: 600; }
-input { width: 100%; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; background: transparent; color: inherit; font: inherit; }
-input:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-button { width: 100%; margin-top: 14px; padding: 12px; border: 0; border-radius: 999px; background: var(--ink); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; }
-button:disabled { opacity: 0.6; cursor: progress; }
-.err { min-height: 1.5em; margin: 12px 0 0; color: var(--accent); font-weight: 600; }
+main.gate { width: 100%; max-width: 380px; padding: 28px; border-radius: 24px; background: var(--g-card); box-shadow: 0 10px 0 rgba(15, 20, 41, 0.12); }
+.gate h1 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.2; }
+.gate p { margin: 0 0 20px; color: var(--g-muted); }
+.gate label { display: block; margin-bottom: 6px; font-weight: 600; }
+.gate input { width: 100%; padding: 12px 14px; border: 2px solid var(--g-line); border-radius: 12px; background: transparent; color: inherit; font: inherit; }
+.gate input:focus { outline: 3px solid var(--g-accent); outline-offset: 1px; border-color: transparent; }
+.gate button { width: 100%; margin-top: 14px; padding: 12px; border: 0; border-radius: 999px; background: var(--g-ink); color: var(--g-bg); font: inherit; font-weight: 700; cursor: pointer; }
+.gate button:disabled { opacity: 0.6; cursor: progress; }
+.gate .err { min-height: 1.5em; margin: 12px 0 0; color: var(--g-accent); font-weight: 600; }${siteChrome ? `
+body.site { display: flex; flex-direction: column; min-height: 100vh; }
+body.site main.gate { margin: clamp(40px, 10vh, 96px) auto; width: calc(100% - 32px); }
+body.site .site-footer { margin-top: auto; }` : ""}
 </style>
 </head>
-<body>
-<main>
+<body${siteChrome ? ' class="site"' : ""}>
+${siteHeader}
+<main class="gate">
   <h1>${title}</h1>
   <p>This page is private. Enter the password to view it.</p>
   <form id="f">
@@ -86,6 +97,7 @@ button:disabled { opacity: 0.6; cursor: progress; }
     <p class="err" id="err" role="alert"></p>
   </form>
 </main>
+${siteFooter}
 <script>
 const D = { salt: "${b64(salt)}", iv: "${b64(iv)}", iter: ${ITER}, ct: "${b64(ct)}" };
 const bytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));

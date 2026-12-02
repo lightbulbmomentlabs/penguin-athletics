@@ -20,9 +20,9 @@ HOME_FIRST_LOAD_BUDGET = 600 * 1024  # bytes, from the spec
 HOME_FULL_SCROLL_WARN = 1200 * 1024
 EXTERNAL = re.compile(r"^\s*(https?:)?//", re.I)
 # Pages allowed one inline script (no src): the Waddle invite page opens the app.
-SCRIPT_OK = {"join/index.html", "review/onboarding/index.html"}
+SCRIPT_OK = {"join/index.html", "review/onboarding/index.html", "creators/brief/index.html"}
 # Password-locked private pages (built by scripts/lock_page.mjs): a password form unlocks the page.
-FORM_OK = {"review/onboarding/index.html"}
+FORM_OK = {"review/onboarding/index.html", "creators/brief/index.html"}
 # The creators page embeds one Instagram Reel (Instagram's embed frame, lazy-loaded). Disclosed in the privacy policy.
 EMBED_OK = {"creators/index.html": "https://www.instagram.com/"}
 PLACEHOLDER = re.compile(r"\{\{[A-Z0-9_]+\}\}")

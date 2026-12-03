@@ -5,7 +5,7 @@
 //
 // Usage: LOCK_PASSWORD=... node scripts/lock_page.mjs <source-folder> <output.html> "<title>"
 // The source folder's index.html must load images as `shots/${name}.jpg` (template literals)
-// or as plain "shots/name.jpg" / "shots/name.mp4" strings. Pages should turn video data URIs
+// or as plain "shots/name.jpg" / "shots/name.webp" / "shots/name.mp4" strings. Pages should turn video data URIs
 // into blob URLs before playing them (iOS Safari won't play a data: video).
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -27,25 +27,25 @@ if (!src || !out || !password) {
 
 // Inline every screenshot as a data URI, then point the page's image paths at that map.
 const shots = {};
-const TYPES = { jpg: "image/jpeg", mp4: "video/mp4" };
+const TYPES = { jpg: "image/jpeg", webp: "image/webp", mp4: "video/mp4" };
 for (const f of readdirSync(join(src, "shots")).sort()) {
   const ext = f.split(".").pop();
   if (!TYPES[ext]) continue;
-  // Videos keep their extension in the key (name.mp4); images use the bare name.
+  // JPEGs use the bare name; other files keep their extension in the key (name.mp4, name.webp).
   const name = ext === "jpg" ? f.slice(0, -4) : f;
   shots[name] = `data:${TYPES[ext]};base64,` + readFileSync(join(src, "shots", f)).toString("base64");
 }
 let html = readFileSync(join(src, "index.html"), "utf8");
 const before = html;
 html = html.replace(/shots\/\$\{([^}]+)\}\.jpg/g, "${__SHOTS[$1]}");
-html = html.replace(/(["'])shots\/([\w-]+)\.(jpg|mp4)\1/g, (_, q, name, ext) => {
-  const key = ext === "jpg" ? name : `${name}.mp4`;
+html = html.replace(/(["'])shots\/([\w-]+)\.(jpg|webp|mp4)\1/g, (_, q, name, ext) => {
+  const key = ext === "jpg" ? name : `${name}.${ext}`;
   if (!shots[key]) throw new Error(`Missing file: shots/${name}.${ext}`);
   return q + shots[key] + q;
 });
 if (html === before) throw new Error("No shots/ references were rewritten; check the source page.");
 html = html.replace(/\/assets\/css\/site\.css(\?v=\w+)?"/g, cssHref + '"');
-const images = Object.fromEntries(Object.entries(shots).filter(([k]) => !k.endsWith(".mp4")));
+const images = Object.fromEntries(Object.entries(shots).filter(([k]) => !k.includes(".")));
 html = html.replace("<head>", `<head>\n<script>window.__SHOTS=${JSON.stringify(images)};</script>`);
 
 const enc = new TextEncoder();

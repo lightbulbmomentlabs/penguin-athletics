@@ -874,9 +874,9 @@ p { margin: 0 0 1em; }
 .creator-final h2 { margin-inline: auto; }
 .creator-reel .wrap { display: grid; gap: 24px; align-items: center; }
 .creator-reel-link { font-weight: 600; color: var(--coral-ink); }
-.creator-reel-frame { width: 100%; max-width: 400px; margin-inline: auto; overflow: hidden; border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); }
+.creator-reel-frame { width: 100%; max-width: 360px; margin-inline: auto; overflow: hidden; border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); }
 /* Instagram's Reel embed: a 9:16 video plus its header and footer bars. */
-.creator-reel-frame iframe { display: block; width: 100%; height: auto; aspect-ratio: 400 / 735; border: 0; }
+.creator-reel-frame iframe { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border: 0; background: #000; }
 @media (min-width: 640px) {
   .perk-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .idea-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }

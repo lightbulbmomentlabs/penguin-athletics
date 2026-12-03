@@ -23,8 +23,8 @@ EXTERNAL = re.compile(r"^\s*(https?:)?//", re.I)
 SCRIPT_OK = {"join/index.html", "review/onboarding/index.html", "creators/brief/index.html"}
 # Password-locked private pages (built by scripts/lock_page.mjs): a password form unlocks the page.
 FORM_OK = {"review/onboarding/index.html", "creators/brief/index.html"}
-# The creators page embeds one Instagram Reel (Instagram's embed frame, lazy-loaded). Disclosed in the privacy policy.
-EMBED_OK = {"creators/index.html": "https://www.instagram.com/"}
+# The creators page embeds one TikTok video (TikTok's embedded player, lazy-loaded). Disclosed in the privacy policy.
+EMBED_OK = {"creators/index.html": "https://www.tiktok.com/player/"}
 PLACEHOLDER = re.compile(r"\{\{[A-Z0-9_]+\}\}")
 CSS_URL = re.compile(r"url\(\s*['\"]?([^'\")]+)")
 SITE_URL = "https://penguinathletics.com"  # absolute URLs here must map to files in public/

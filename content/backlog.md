@@ -44,7 +44,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [x] incline-walking-does-it-burn-more-calories | weight | Incline walking: does it burn more calories?
 - [ ] walking-and-bone-density-in-women | longevity | Walking and bone density in women
 - [ ] walking-pad-at-your-desk-is-it-worth-it | basics | Walking pad at your desk: is it worth it?
-- [ ] walking-for-burnout-recovery | mind | Walking for burnout recovery
+- [x] walking-for-burnout-recovery | mind | Walking for burnout recovery
 - [ ] how-fast-should-you-walk-for-heart-health | heart | How fast should you walk for heart health?
 - [ ] walking-and-pcos-what-the-research-says | weight | Walking and PCOS: what the research says
 - [ ] walking-and-breast-cancer-risk-what-the-research-says | longevity | Walking and breast cancer risk: what the research says

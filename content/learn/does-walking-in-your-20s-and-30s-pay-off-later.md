@@ -4,6 +4,7 @@ pillar: longevity
 description: Likely yes. Being fit and active in your 20s and 30s is linked to lower risk of early death and heart disease decades later, plus better midlife memory.
 answer: It likely does. In a U.S. study that followed about 4,800 adults from their 20s, each extra minute women lasted on a treadmill fitness test was linked to a 27% lower risk of dying in midlife. Walking builds that kind of fitness, and staying active through young adulthood is also linked to less weight gain and better memory in your 40s and 50s.
 published: 2026-11-27
+updated: 2026-12-02
 keywords: does walking in your 20s pay off, exercise in your 20s and 30s, benefits of exercise in young adulthood, walking in your 30s, fitness in your 20s and heart health later, does exercise when young help later in life, walking for women in their 20s, walking and long-term health, young adult fitness and longevity, is it worth exercising in your 20s, peak bone mass walking
 pose: waddler-hyped
 gary: Future you is reading this over your shoulder, and they would like you off the couch.
@@ -59,7 +60,7 @@ This matters especially for women. According to the National Institutes of Healt
 
 The NIH lists brisk walking at 3 to 4 miles per hour as a weight-bearing exercise, the kind that makes bones work harder [8]. It says exercise prevents bone loss in adults, and that mixing weight-bearing activity with strength training is best for building and keeping healthy bones [8].
 
-So walking in your 20s and 30s counts toward your bones, but it works best alongside some strength training.
+So walking in your 20s and 30s counts toward your bones, but it works best alongside some strength training. For the full research, see [does walking build bone density in women?](/learn/walking-and-bone-density-in-women/)
 
 ## Is it too late if you weren't active in your 20s?
 

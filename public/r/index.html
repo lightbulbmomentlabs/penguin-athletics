@@ -41,9 +41,10 @@
       <button class="btn" id="copy" type="button">Copy code</button>
     </div>
     <div class="join-actions">
+      <a class="btn" id="open" href="penguin://home" style="display: none">Open in Penguin</a>
       <a class="app-store-badge" href="https://apps.apple.com/us/app/penguin-step-counter-pedometer/id6831137240"><img src="/assets/img/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store"></a>
     </div>
-    <p class="fine" id="how" hidden>Get Penguin, then tap “Have a friend’s code?” on the welcome screen and paste. Already in? Settings, then “Enter a friend’s code.”</p>
+    <p class="fine" id="how" hidden>New to Penguin? Get it, then come back and tap Open in Penguin. Or paste the code on the welcome screen.</p>
     <p class="fine" id="free">Penguin is free on iPhone.</p>
   </div>
 </main>
@@ -58,6 +59,9 @@
     box.textContent = text;
     document.getElementById("lede").textContent = "Get a bonus sticker crate with my code.";
     document.getElementById("ref").hidden = false;
+    var open = document.getElementById("open");
+    open.href = "penguin://r?c=" + c.toUpperCase();
+    open.style.display = "";
     document.getElementById("how").hidden = false;
     document.getElementById("free").hidden = true;
     function selectCode() {

@@ -49,8 +49,12 @@
     var q = new URLSearchParams(location.search);
     var code = q.get("c") || "";
     var name = (q.get("n") || "").trim();
+    // r: the inviter's friend code, so a brand-new friend counts as their referral too.
+    var r = (q.get("r") || "").trim();
     if (/^[A-Za-z0-9_-]{8,80}$/.test(code)) {
-      document.getElementById("open").href = "penguin://join?c=" + code;
+      var open = "penguin://join?c=" + code;
+      if (/^[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/i.test(r)) open += "&r=" + r.toUpperCase();
+      document.getElementById("open").href = open;
     }
     if (/^[\p{L}\p{N} '’.\-&!]{1,40}$/u.test(name)) {
       var title = "Join " + name;

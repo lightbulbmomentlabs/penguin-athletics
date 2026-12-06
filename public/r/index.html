@@ -37,7 +37,7 @@
     <h1>Walk with me on Penguin</h1>
     <p id="lede">Get Penguin and walk with your friends.</p>
     <div class="ref-box" id="ref" hidden>
-      <div class="ref-code" id="code">WADDLE-······</div>
+      <div class="ref-code" id="code">PENGUIN-······</div>
       <button class="btn" id="copy" type="button">Copy code</button>
     </div>
     <div class="join-actions">
@@ -52,7 +52,7 @@
   (function () {
     var c = (new URLSearchParams(location.search).get("c") || "").trim();
     if (!/^[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/i.test(c)) return;
-    var text = "WADDLE-" + c.toUpperCase();
+    var text = "PENGUIN-" + c.toUpperCase();
     var box = document.getElementById("code");
     var btn = document.getElementById("copy");
     box.textContent = text;

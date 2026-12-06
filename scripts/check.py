@@ -19,8 +19,8 @@ PAGES = ["index.html", "404.html", "privacy/index.html", "terms/index.html", "su
 HOME_FIRST_LOAD_BUDGET = 600 * 1024  # bytes, from the spec
 HOME_FULL_SCROLL_WARN = 1200 * 1024
 EXTERNAL = re.compile(r"^\s*(https?:)?//", re.I)
-# Pages allowed one inline script (no src): the Waddle invite page opens the app.
-SCRIPT_OK = {"join/index.html", "review/onboarding/index.html", "creators/brief/index.html"}
+# Pages allowed one inline script (no src): the Waddle invite page opens the app; /r/ shows and copies a referral code.
+SCRIPT_OK = {"join/index.html", "r/index.html", "review/onboarding/index.html", "creators/brief/index.html"}
 # Password-locked private pages (built by scripts/lock_page.mjs): a password form unlocks the page.
 FORM_OK = {"review/onboarding/index.html", "creators/brief/index.html"}
 # The creators page embeds one TikTok video (TikTok's embedded player, lazy-loaded). Disclosed in the privacy policy.

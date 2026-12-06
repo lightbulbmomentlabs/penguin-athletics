@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walk with me on Penguin</title>
+  <meta name="description" content="Get a bonus sticker crate with my code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fa8c7a">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9f3bbf46">
+  <meta name="apple-itunes-app" content="app-id=6831137240">
+  <meta property="og:site_name" content="Penguin Athletics">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://penguinathletics.com/r/">
+  <meta property="og:title" content="Walk with me on Penguin">
+  <meta property="og:description" content="Get a bonus sticker crate with my code.">
+  <meta property="og:image" content="https://penguinathletics.com/assets/og/join.jpg?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Five cartoon penguins in a walking club, with goal check-ins and a poke.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Walk with me on Penguin">
+  <meta name="twitter:description" content="Get a bonus sticker crate with my code.">
+  <meta name="twitter:image" content="https://penguinathletics.com/assets/og/join.jpg?v=4">
+</head>
+<body>
+<main class="lost join">
+  <div class="wrap">
+    <a class="join-brand" href="/"><img src="/assets/img/icon-80.webp" alt="" width="80" height="80"><img class="join-word" src="/assets/logo/penguin-wordmark-navy.svg?v=2" alt="Penguin" width="1608" height="712"></a>
+    <img src="/assets/img/invite-squad-360.webp"
+         srcset="/assets/img/invite-squad-360.webp 360w, /assets/img/invite-squad-720.webp 720w"
+         sizes="(min-width: 600px) 320px, 70vw" width="720" height="720"
+         alt="Four penguins walking together across the ice.">
+    <h1>Walk with me on Penguin</h1>
+    <p id="lede">Get Penguin and walk with your friends.</p>
+    <div class="ref-box" id="ref" hidden>
+      <div class="ref-code" id="code">WADDLE-······</div>
+      <button class="btn" id="copy" type="button">Copy code</button>
+    </div>
+    <div class="join-actions">
+      <a class="app-store-badge" href="https://apps.apple.com/us/app/penguin-step-counter-pedometer/id6831137240"><img src="/assets/img/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store"></a>
+    </div>
+    <p class="fine" id="how" hidden>Get Penguin, then tap “Have a friend's code?” and paste.</p>
+    <p class="fine" id="free">Penguin is free on iPhone.</p>
+  </div>
+</main>
+<script>
+  // The app shares these links: /r/?c=<6-character referral code>.
+  (function () {
+    var c = (new URLSearchParams(location.search).get("c") || "").trim();
+    if (!/^[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/i.test(c)) return;
+    var text = "WADDLE-" + c.toUpperCase();
+    var box = document.getElementById("code");
+    var btn = document.getElementById("copy");
+    box.textContent = text;
+    document.getElementById("lede").textContent = "Get a bonus sticker crate with my code.";
+    document.getElementById("ref").hidden = false;
+    document.getElementById("how").hidden = false;
+    document.getElementById("free").hidden = true;
+    function selectCode() {
+      var r = document.createRange();
+      r.selectNodeContents(box);
+      var s = window.getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+    }
+    var timer;
+    function copied(label) {
+      btn.textContent = label;
+      clearTimeout(timer);
+      timer = setTimeout(function () { btn.textContent = "Copy code"; }, 1800);
+    }
+    btn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { copied("Copied"); },
+          function () { selectCode(); copied("Code selected"); });
+      } else {
+        selectCode();
+        copied("Code selected");
+      }
+    });
+  })();
+</script>
+</body>
+</html>

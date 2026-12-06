@@ -74,7 +74,7 @@ Needs `brew install webp ffmpeg`. It also builds the hero's moving penguin: the 
 
 The homepage's device group (`public/assets/img/device-*.webp`) uses Apple's official
 Product Bezels (Apple Design Resources) with real app screens captured from the iPhone 18 Pro,
-iPhone Duo, and Apple Watch simulators (`-previewUser -todaySteps 7400`, status bar at 9:41).
+iPhone Duo, and Apple Watch simulators (`-previewUser`, status bar at 9:41). The iPhone and Duo show the Penguin tab: the iPhone uses the App Store shot, the Duo a closed-screen capture with `-todaySteps 5480 -quiet -storeShots`.
 Apple's license for those bezels is in each bezel download.
 
 ## Hosting

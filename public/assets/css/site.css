@@ -129,7 +129,7 @@ p { margin: 0 0 1em; }
 .site-nav a { text-decoration: none; }
 .site-nav a:hover { text-decoration: underline; }
 
-/* TikTok and Instagram, always in reach without crowding the hero. */
+/* TikTok, Instagram and Discord, always in reach without crowding the hero. */
 .header-social { display: flex; gap: 6px; }
 .site-nav { margin-left: auto; }
 .header-social a {
@@ -175,6 +175,8 @@ p { margin: 0 0 1em; }
   .site-header .logo { flex: none; gap: 8px; }
   .logo .logo-word { height: 36px; margin: 4px 0 -4px; }
   .menu { display: block; }
+  /* Three icons don't fit beside Learn on phones; Discord moves into the menu. */
+  .header-social a[href*="discord"] { display: none; }
 }
 /* Very narrow phones: the social icons step aside for Learn (they're in the footer too). */
 @media (max-width: 369px) { .header-social { display: none; } }
@@ -209,6 +211,7 @@ p { margin: 0 0 1em; }
 .socials span { line-height: 1.15; }
 .social-tiktok svg { color: #000; }
 .social-instagram svg { color: #d62976; }
+.social-discord svg { color: #5865f2; }
 .site-footer .socials { justify-content: center; margin-top: 20px; }
 .site-footer .socials a { background: var(--navy); color: var(--cream); box-shadow: none; }
 .site-footer .socials svg { color: currentColor; }

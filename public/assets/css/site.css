@@ -997,3 +997,13 @@ p, li, figcaption { text-wrap: pretty; }
 .speech, .locker-caption, .tone-blurb { text-wrap: balance; }
 /* Floating pill: no grey track, so only the picked tone reads as selected. */
 .tone-float .tone-seg { background: transparent; }
+
+/* ---------- Referral share (/r/) ---------- */
+.ref-box { display: grid; justify-items: center; gap: 14px; margin: 4px 0 12px; }
+.ref-box[hidden] { display: none; }
+.ref-code {
+  padding: 14px 22px; border-radius: 18px; background: var(--navy); color: var(--cream);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: clamp(1.5rem, 7vw, 2.2rem);
+  font-weight: 700; letter-spacing: 0.08em; box-shadow: var(--shadow); user-select: all; -webkit-user-select: all;
+}
+button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }

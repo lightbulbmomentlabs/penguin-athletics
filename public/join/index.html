@@ -44,22 +44,46 @@
   </div>
 </main>
 <script>
-  // The app makes these links: /join/?c=<invite code>&n=<waddle name>.
+  // The app makes these links: /join/?w=<invite code>&n=<waddle name>&r=<referral code>.
+  // Older invites carry an iCloud share ID instead: /join/?c=<code>&n=<name>.
   (function () {
     var q = new URLSearchParams(location.search);
-    var code = q.get("c") || "";
+    var w = (q.get("w") || "").replace(/[\s-]/g, "").toUpperCase();
+    var c = q.get("c") || "";
     var name = (q.get("n") || "").trim();
     // r: the inviter's friend code, so a brand-new friend counts as their referral too.
     var r = (q.get("r") || "").trim();
-    if (/^[A-Za-z0-9_-]{8,80}$/.test(code)) {
-      var open = "penguin://join?c=" + code;
+    var open = null;
+    if (/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8}$/.test(w)) open = "penguin://join?w=" + w;
+    else if (/^[A-Za-z0-9_-]{8,80}$/.test(c)) open = "penguin://join?c=" + c;
+    if (open) {
       if (/^[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/i.test(r)) open += "&r=" + r.toUpperCase();
       document.getElementById("open").href = open;
     }
-    if (/^[\p{L}\p{N} '’.\-&!]{1,40}$/u.test(name)) {
-      var title = "Join " + name;
+    function show(n) {
+      if (typeof n !== "string" || !/^[\p{L}\p{N} '’.\-&!]{1,40}$/u.test(n.trim())) return;
+      var title = "Join " + n.trim();
       document.getElementById("title").textContent = title;
       document.title = title + " · Penguin";
+    }
+    show(name);
+    // Server invites: the waddle's real name (it may have been renamed since the link was
+    // made), how many are in it, and whether it's full. Any failure (bad code, server off,
+    // offline) leaves the plain page as it is.
+    if (open && open.indexOf("?w=") > 0 && window.fetch) {
+      fetch("https://gary-lines.kevin-8a9.workers.dev/v1/waddle/preview?code=" + w)
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (p) {
+          if (!p) return;
+          show(p.name);
+          var line = document.querySelector(".join p");
+          if (p.full) {
+            line.textContent = "This waddle's full. 8 penguins max.";
+          } else if (typeof p.members === "number" && p.members >= 1 && p.members <= 8) {
+            line.textContent = p.members + (p.members === 1 ? " penguin" : " penguins") + " in this waddle. Poke the slackers.";
+          }
+        })
+        .catch(function () {});
     }
   })();
 </script>

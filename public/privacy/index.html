@@ -134,7 +134,7 @@
     </div>
   </div>
   <div class="wrap prose">
-    <p class="updated">Last updated: December 3, 2026</p>
+    <p class="updated">Last updated: December 9, 2026</p>
 
     <h2>Who we are</h2>
     <p>The Penguin app (“the app”) and this website are published by Lightbulb Moment Labs, Inc. (“we,” “us”). Questions about this policy: <a href="mailto:gary@penguinathletics.com">gary@penguinathletics.com</a>.</p>
@@ -147,7 +147,7 @@
           <li><strong>Usage stats</strong> (on unless you turn them off): which features you use, to PostHog. Never your steps or health data.</li>
           <li><strong>Gary's fresh lines</strong> (only if you say yes): rough goal progress, to Anthropic's AI.</li>
           <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, on our server.</li>
-          <li><strong>Waddles</strong> (only if you create or join one): a progress summary, through Apple's iCloud.</li>
+          <li><strong>Waddles</strong> (only if you create or join one): a progress summary, on our server.</li>
           <li><strong>Weather in his sky</strong> (only if you turn it on): your approximate location, to Apple Weather only.</li>
         </ul>
       </li>
@@ -211,18 +211,20 @@
     <p>Your penguin's name, goal, tone, rest days, Aura, streaks, unlocks, expedition progress, and history are stored on your device, including in storage shared with the app's widgets. They may be included in your device backups, depending on your settings.</p>
 
     <h3>Waddles (optional)</h3>
-    <p>Waddles let you see how friends are doing. When you create or join a waddle, the app stores the following in iCloud using Apple's CloudKit, where the waddle's members can see it:</p>
+    <p>Waddles let you see how friends are doing. When you create or join a waddle, our server stores the following, where the waddle's members can see it:</p>
     <ul>
-      <li>an ID iCloud assigns to your account for this app (not your name or email);</li>
+      <li>a random ID for you, made from a secret kept in your iCloud Keychain (not your name, email, or Apple ID);</li>
       <li>your penguin's name, Aura, form (stage), and outfit, and its Rookery ID if you've joined the Rookery;</li>
+      <li>your first name, only if you add one, so members know which penguin is yours (you can change or clear it in Settings);</li>
       <li>today's progress toward your goal, rounded to the nearest 10%, plus your streak and whether today is a rest day;</li>
-      <li>the stickers, landmarks and expedition titles you've collected (landmarks are reached by walking, so they give a rough idea of how far you've walked overall);</li>
+      <li>the stickers, landmarks and expedition titles you've collected, and your race wins (landmarks are reached by walking, so they give a rough idea of how far you've walked overall);</li>
       <li>when your summary was last updated;</li>
-      <li>the waddle's name;</li>
-      <li>pokes: who sent them, who they were for, the message, and when.</li>
+      <li>the waddle's name, who's in it, and who the owner has removed;</li>
+      <li>pokes: who sent them, who they were for, the message, and when, kept for 2 days.</li>
     </ul>
-    <p>Your step counts and step history are not shared. Waddle data lives in the iCloud accounts of the waddle's owner and members, not on our servers, and we can't read it. iCloud sharing is provided by Apple and is also covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Depending on your iCloud settings, Apple may show your iCloud name to other members.</p>
-    <p>Anyone with your waddle's invite link can join, so share it only with people you want in. The owner can remove members or close the waddle, which deletes it for everyone. You can report or block a member from their menu in the waddle.</p>
+    <p>Your step counts and step history are not shared. Waddle data is kept under your random ID, not your Apple ID or device. To stop people guessing invite codes, our server counts wrong codes each day against your install ID and a scrambled (hashed) form of your network's IP address.</p>
+    <p>Anyone with your waddle's invite link can join, so share it only with people you want in. Anyone with the link can also see the waddle's name, the owner's penguin name, and how many penguins are in it. The owner can reset the link, remove members (who then can't rejoin that waddle), or close the waddle, which deletes it for everyone. You can report or block a member from their menu in the waddle.</p>
+    <p>Waddles used to live in Apple's iCloud. A waddle made before this change moves to our server once its members update the app. When it moves, the owner's phone sends our server each member's last summary (without first names) and the ID iCloud gave them, so they can be put back in when they update. Members who never update are dropped after 90 days. Until the owner's phone deletes the old iCloud copy, usually within about 60 days of the move, your app may keep writing your summary there for members who haven't updated. iCloud is provided by Apple and covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
     <h3>Apple Watch</h3>
     <p>If you use the Apple Watch app, your steps, walks, and your penguin's state sync between your iPhone and your watch over Apple's own connection between them. Nothing extra goes to our servers. Walks you start on the watch are saved to Apple Health on your devices.</p>
@@ -230,9 +232,9 @@
     <h3>Notifications</h3>
     <p>Notifications are optional. The app uses them for goal celebrations, gentle reminders, waddle pokes and new waddle members, Rookery roasts and cheers, and, if you start a free trial, a reminder before it ends. Most are scheduled on your device. A few come from outside it:</p>
     <ul>
-      <li>When someone joins your waddle, iCloud sends you the notification.</li>
-      <li>Waddle pokes and Rookery roasts and cheers are sent by our server through Apple's push service, so they arrive even when the app is closed. For this, our server stores your device's push token, your time zone offset (so it can stay quiet at night), and the random IDs of penguins you've blocked, under a random ID made on your phone. It doesn't know who is in which waddle.</li>
-      <li>A poke's message passes through our server on its way to your friend's phone and isn't stored.</li>
+      <li>When someone joins your waddle, our server sends you the notification through Apple's push service.</li>
+      <li>Waddle pokes and Rookery roasts and cheers are sent by our server through Apple's push service, so they arrive even when the app is closed. For this, our server stores your device's push token, your time zone offset (so it can stay quiet at night), and the random IDs of penguins you've blocked, under a random ID made on your phone. When your waddle changes, our server also sends your friends' apps a silent push so they can update.</li>
+      <li>A poke's message passes through our server on its way to your friend's phone. In a waddle, it's kept for 2 days so your friend still sees it if the notification doesn't arrive.</li>
     </ul>
     <p>Push tokens are deleted when you turn off Rookery notifications, leave the Rookery, leave all your waddles, or when Apple tells us a token no longer works. You can turn all notifications off anytime in iOS Settings.</p>
 
@@ -245,7 +247,7 @@
     <h2>Who processes data for us</h2>
     <ul>
       <li><strong>PostHog</strong> collects usage stats (unless you turn them off).</li>
-      <li><strong>Cloudflare</strong> hosts our server (Gary's line server, the Rookery, and push notifications). It may keep standard request logs, such as IP addresses, for security and operations.</li>
+      <li><strong>Cloudflare</strong> hosts our server (Gary's line server, the Rookery, waddles, and push notifications). It may keep standard request logs, such as IP addresses, for security and operations.</li>
       <li><strong>Anthropic</strong> writes Gary's fresh lines (unless you turn them off) and helps check Rookery names.</li>
       <li><strong>RevenueCat</strong> manages subscriptions.</li>
       <li><strong>Apple</strong> provides Health, iCloud, push notifications, payments, and the weather (WeatherKit).</li>
@@ -275,7 +277,7 @@
       <li><strong>Weather:</strong> Settings › Weather in his sky, or Location in iOS Settings › Privacy &amp; Security › Location Services › Penguin.</li>
       <li><strong>Rookery:</strong> Settings › Show my penguin in the Rookery. Turning it off deletes your penguin from our server.</li>
       <li><strong>Reset:</strong> Settings › Reset everything clears his progress on your phone, removes your penguin from the Rookery, and gives you a new analytics ID. Your Apple Health data is untouched.</li>
-      <li><strong>Waddles:</strong> leaving a waddle stops your updates, but your last summary stays with that waddle until its owner removes you or closes it. Closing your own waddle deletes it for everyone.</li>
+      <li><strong>Waddles:</strong> leaving a waddle, or being removed, deletes your summary from it. Closing your own waddle deletes it for everyone, with its members, invite link, and pokes.</li>
       <li><strong>Deleting the app</strong> removes its data from your device.</li>
     </ul>
     <p>Depending on where you live, you may have rights to access, correct, or delete personal data. For anything not covered above, email us at <a href="mailto:gary@penguinathletics.com">gary@penguinathletics.com</a>.</p>

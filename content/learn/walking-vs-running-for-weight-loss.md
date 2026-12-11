@@ -4,7 +4,7 @@ pillar: weight
 description: Running uses about twice the energy per minute, and in one big study it was linked to more weight loss. Walking still works, and it's easier to keep up.
 answer: Running usually has the edge for weight loss, mostly because it uses about twice as much energy per minute as brisk walking. In a study of about 47,000 walkers and runners, the same amount of exercise energy was linked to more weight loss from running, but walkers were better at keeping their habit going. The best choice is the one you'll do most weeks, ideally alongside changes in eating.
 published: 2026-11-26
-updated: 2026-11-30
+updated: 2026-12-11
 keywords: walking vs running for weight loss, is running better than walking for weight loss, walking or running to lose weight, does running burn more calories than walking, calories walking vs running per mile, brisk walking vs jogging weight loss, can you lose weight walking instead of running, running vs walking belly fat, does running make you hungrier, walking vs running calories per minute, incline walking vs running
 pose: waddler-hyped
 gary: The fastest you've moved all week was hitting "skip intro." Walk or run, just pick one.
@@ -50,7 +50,7 @@ This was an observational study, and people reported their own exercise and weig
 
 ## Does exercise intensity really matter for fat?
 
-Less than you might think, at least in the short term. A review of 13 trials in adults aged 18 to 45 with higher body weight compared hard interval training with steady, moderate exercise [6]. Both reduced total body fat and waist size, with no significant difference between them [6]. The interval training just took about **40% less time** [6].
+Less than you might think, at least in the short term. A review of 13 trials in adults aged 18 to 45 with higher body weight compared hard interval training with steady, moderate exercise [6]. Both reduced total body fat and waist size, with no significant difference between them [6]. The interval training just took about **40% less time** [6]. For the full comparison, see [walking vs HIIT for weight loss](/learn/walking-vs-hiit-for-weight-loss/).
 
 The authors noted these body fat changes came without matching changes on the scale [6]. The effects showed up with running-based training but not cycling, and the review didn't test walking [6].
 

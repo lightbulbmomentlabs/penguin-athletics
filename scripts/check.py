@@ -20,6 +20,11 @@ HOME_FIRST_LOAD_BUDGET = 600 * 1024  # bytes, from the spec
 HOME_FULL_SCROLL_WARN = 1200 * 1024
 EXTERNAL = re.compile(r"^\s*(https?:)?//", re.I)
 # Pages allowed one inline script (no src): the Waddle invite page opens the app; /r/ shows and copies a referral code.
+# The one JavaScript file on the site: the home page's talking hero, reel, pop-ins and lazy clips.
+# Deferred, small, and optional: without it the page shows every section's finished state.
+SCRIPT_SRC_OK = {"index.html": "/assets/js/home.js"}
+SCRIPT_FILE_OK = "assets/js/home.js"
+SCRIPT_FILE_MAX = 8 * 1024
 SCRIPT_OK = {"join/index.html", "r/index.html", "review/onboarding/index.html", "creators/brief/index.html"}
 # Password-locked private pages (built by scripts/lock_page.mjs): a password form unlocks the page.
 FORM_OK = {"review/onboarding/index.html", "creators/brief/index.html"}
@@ -156,7 +161,7 @@ def site_path(url):
 
 def video_urls(video, sources):
     """Every URL a <video> may load: its poster and each <source>."""
-    return [u for u in [video.get("poster", ""), video.get("src", "")] + [s.get("src", "") for s in sources] if u]
+    return [u for u in [video.get("poster", ""), video.get("src", "")] + [s.get("src", "") or s.get("data-src", "") for s in sources] if u]
 
 
 def file_key(url, base):
@@ -214,9 +219,12 @@ def report_weight(path, raw, page, errors, warnings):
         poster = file_key(video.get("poster", ""), path) if video.get("poster") else None
         if poster:
             eager[poster] = True
-        files = [f for f in (file_key(s.get("src", ""), path) for s in sources) if f]
+        # A data-lazy clip (no autoplay) only loads near the viewport, so it counts toward full scroll.
+        lazy_clip = "data-lazy" in video and "autoplay" not in video
+        files = [f for f in (file_key(s.get("src", "") or s.get("data-src", ""), path) for s in sources) if f]
         if files:
-            eager[max(files, key=lambda f: f.stat().st_size)] = True
+            biggest = max(files, key=lambda f: f.stat().st_size)
+            eager[biggest] = eager.get(biggest, False) or not lazy_clip
     lazy = 0
     for f, is_eager in eager.items():
         if is_eager:
@@ -261,6 +269,8 @@ def check_page(rel, errors, warnings, launch):
     for attrs, text in page.scripts:
         # The Waddle invite page needs one small inline script to build the penguin:// link.
         if rel in SCRIPT_OK and not attrs.get("src") and attrs.get("type") in (None, "", "text/javascript"):
+            continue
+        if attrs.get("src") and SCRIPT_SRC_OK.get(rel) == attrs.get("src") and "defer" in attrs and not text.strip():
             continue
         if attrs.get("type") != "application/ld+json" or attrs.get("src"):
             errors.append(f"{rel}: <script> is not allowed (only inline application/ld+json)")
@@ -430,7 +440,31 @@ def check_assets(errors):
             if target and not exists_exact(target):
                 errors.append(f"{css.name}: missing file {u}")
     for js in SITE.rglob("*.js"):
-        errors.append(f"{js.relative_to(SITE)}: no JavaScript files allowed")
+        rel = js.relative_to(SITE).as_posix()
+        if rel != SCRIPT_FILE_OK:
+            errors.append(f"{rel}: no JavaScript files allowed (only {SCRIPT_FILE_OK})")
+        elif js.stat().st_size > SCRIPT_FILE_MAX:
+            errors.append(f"{rel}: {js.stat().st_size} bytes, keep it under {SCRIPT_FILE_MAX}")
+
+
+CHROME_SKIP = {"review/onboarding/index.html"}  # private internal board, not part of the site
+
+
+def check_chrome(errors):
+    """Every page carries the one shared header and footer from site_chrome.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import site_chrome
+    want_h, want_f = site_chrome.normalize(site_chrome.header()), site_chrome.normalize(site_chrome.footer())
+    for page in sorted(SITE.rglob("*.html")):
+        rel = page.relative_to(SITE).as_posix()
+        if rel in CHROME_SKIP:
+            continue
+        text = page.read_text(encoding="utf-8")
+        h, f = site_chrome.HEADER_RE.search(text), site_chrome.FOOTER_RE.search(text)
+        if not h or site_chrome.normalize(h.group(0)) != want_h:
+            errors.append(f"{rel}: header differs from site_chrome.py, run python3 scripts/stamp_chrome.py")
+        if not f or site_chrome.normalize(f.group(0)) != want_f:
+            errors.append(f"{rel}: footer differs from site_chrome.py, run python3 scripts/stamp_chrome.py")
 
 
 def check_css_version(errors):
@@ -461,6 +495,7 @@ def main():
     check_learn(errors)
     check_assets(errors)
     check_css_version(errors)
+    check_chrome(errors)
 
     for w in warnings:
         print("warn:", w)

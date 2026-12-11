@@ -83,8 +83,14 @@ main.gate { width: 100%; max-width: 380px; padding: 28px; border-radius: 24px; b
 .gate button { width: 100%; margin-top: 14px; padding: 12px; border: 0; border-radius: 999px; background: var(--g-ink); color: var(--g-bg); font: inherit; font-weight: 700; cursor: pointer; }
 .gate button:disabled { opacity: 0.6; cursor: progress; }
 .gate .err { min-height: 1.5em; margin: 12px 0 0; color: var(--g-accent); font-weight: 600; }${siteChrome ? `
-body.site { display: flex; flex-direction: column; min-height: 100vh; }
-body.site main.gate { margin: clamp(40px, 10vh, 96px) auto; width: calc(100% - 32px); }
+body.site { display: flex; flex-direction: column; min-height: 100vh; background: var(--yellow); }
+body.site main.gate { margin: clamp(40px, 10vh, 96px) auto; width: calc(100% - 32px); max-width: 420px; border: 3px solid var(--ink); border-radius: var(--radius); background: #fff; box-shadow: 8px 8px 0 var(--ink); rotate: -0.6deg; }
+body.site .gate h1 { font: 800 clamp(2.4rem, 9vw, 3.2rem)/0.9 var(--display); text-transform: uppercase; margin-bottom: 10px; }
+body.site .gate p { color: var(--ink); font-weight: 500; }
+body.site .gate input { border: 3px solid var(--ink); border-radius: 10px; }
+body.site .gate input:focus { outline: 3px solid var(--coral); border-color: var(--ink); }
+body.site .gate button { border: 3px solid var(--ink); background: var(--coral); color: var(--ink); font: 800 1.35rem/1 var(--display); text-transform: uppercase; letter-spacing: 0.03em; box-shadow: 4px 4px 0 var(--ink); }
+body.site .gate button:active { translate: 2px 2px; box-shadow: 2px 2px 0 var(--ink); }
 body.site .site-footer { margin-top: auto; }` : ""}
 </style>
 </head>
@@ -92,7 +98,7 @@ body.site .site-footer { margin-top: auto; }` : ""}
 ${siteHeader}
 <main class="gate">
   <h1>${title}</h1>
-  <p>This page is private. Enter the password to view it.</p>
+  <p>Creators only. Enter the password Gary sent you.</p>
   <form id="f">
     <label for="pw">Password</label>
     <input id="pw" type="password" autocomplete="current-password" autofocus required>

@@ -50,7 +50,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [ ] walking-and-breast-cancer-risk-what-the-research-says | longevity | Walking and breast cancer risk: what the research says
 - [ ] walking-while-pregnant-what-to-know | basics | Walking while pregnant: what to know
 - [ ] walking-and-postpartum-mood | mind | Walking and postpartum mood
-- [ ] does-walking-lower-your-resting-heart-rate | heart | Does walking lower your resting heart rate?
+- [x] does-walking-lower-your-resting-heart-rate | heart | Does walking lower your resting heart rate?
 - [ ] walking-vs-hiit-for-weight-loss | weight | Walking vs HIIT for weight loss
 - [ ] does-walking-slow-biological-aging | longevity | Does walking slow biological aging?
 - [ ] walking-after-having-a-baby-when-and-how-to-start | basics | Walking after having a baby: when and how to start

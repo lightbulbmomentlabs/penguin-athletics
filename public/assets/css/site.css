@@ -1240,3 +1240,9 @@ body:has(#tone-unfiltered:checked) .mega .t-unfiltered, body:has(#tone-spicy:che
 .pillar-card a:hover { transform: translate(-2px, -2px) rotate(-0.5deg); box-shadow: 7px 7px 0 var(--ink); }
 .pillar-card strong { font: 800 1.6rem/0.95 var(--display); text-transform: uppercase; }
 .pillar-card small { color: var(--ink); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 800; }
+
+/* Creators: applications go through SideShift (a label, not a link) */
+.creators .ss-badge { display: inline-block; padding: 12px 18px 10px; border: 3px solid var(--ink); border-radius: 12px; background: var(--ink); color: var(--yellow); font: 800 1.4rem/1 var(--display); text-transform: uppercase; letter-spacing: 0.03em; rotate: -1.5deg; }
+.creator-cta span:not(.ss-badge) { max-width: 34ch; }
+.ss-final { margin: 24px 0 12px; }
+.creator-final .ss-final .ss-badge { font-size: 1.7rem; padding: 14px 22px 12px; }

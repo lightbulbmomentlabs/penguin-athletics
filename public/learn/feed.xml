@@ -6,7 +6,14 @@
   <atom:link href="https://penguinathletics.com/learn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Evidence-based guides to the health benefits of walking.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Can walking help your mood after having a baby?</title>
+    <link>https://penguinathletics.com/learn/walking-and-postpartum-mood/</link>
+    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-and-postpartum-mood/</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    <description>It can help. A 2025 review of 19 trials found that exercise after giving birth reduced the severity of depression symptoms, and trials built around walking point the same way. Walking works best alongside care, not instead of it: if low mood lasts longer than two weeks after birth, talk to your doctor or midwife.</description>
+  </item>
   <item>
     <title>Incline walking: does it burn more calories?</title>
     <link>https://penguinathletics.com/learn/incline-walking-does-it-burn-more-calories/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://penguinathletics.com/learn/walking-heart-health/</guid>
     <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     <description>Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.</description>
-  </item>
-  <item>
-    <title>Walking basics: the complete beginner&#x27;s guide</title>
-    <link>https://penguinathletics.com/learn/walking-basics/</link>
-    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-basics/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-    <description>Adults need at least 150 minutes of moderate activity a week, and brisk walking counts. That&#x27;s about 30 minutes a day, five days a week, at a pace where you can talk but not sing. If you&#x27;re starting from zero, any amount helps, so begin small and build up gradually.</description>
   </item>
 </channel>
 </rss>

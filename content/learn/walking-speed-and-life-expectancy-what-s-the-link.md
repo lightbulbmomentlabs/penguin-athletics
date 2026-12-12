@@ -4,6 +4,7 @@ pillar: longevity
 description: Faster walkers tend to live longer: each 0.1 m/s faster is linked to 12% lower risk of death in older adults. What speed signals, and if speeding up helps.
 answer: People who naturally walk faster tend to live longer. In a pooled study of 34,485 adults 65 and older, each 0.1 meter per second of extra walking speed was linked to a 12% lower risk of death, and speeds of about 1.0 meter per second (around 2.2 mph) or faster went with longer-than-expected survival. Speed is partly a sign of overall health, so it shows a strong link rather than proof that walking faster adds years.
 published: 2026-11-17
+updated: 2026-12-12
 keywords: walking speed and life expectancy, does walking fast help you live longer, gait speed and mortality, brisk walking and longevity, how fast should I walk, walking pace and death risk, gait speed sixth vital sign, average walking speed by age, slow walking health risk, walking speed older adults, brisk walkers live longer
 pose: waddler-hyped
 gary: You speed-walk to the fridge like it owes you money. Use that energy outside.
@@ -58,7 +59,7 @@ There are hints, though no trial has proven it yet.
 
 - In 439 adults aged 65 and older, those whose usual walking speed improved by 0.1 meter per second over a year had lower death rates over the next 8 years [7]. Death rates were 31.6% for people who improved, compared with 49.3% for those who never improved [7]. The authors said more research is needed to see whether *raising* someone's speed changes survival [7].
 - A pooled study of 50,225 British walkers found that an average or brisk pace was linked to a **20% and 24% lower risk of death**, compared with a slow pace [8]. The authors wrote that, *if* the link is causal, walking faster could lower risk [8].
-- A genetic study in about 406,000 UK adults found that average and brisk walkers had longer telomeres, the protective caps on chromosomes that tend to shorten with age [9]. Its genetic analysis suggested that a faster pace may lead to longer telomeres, and not the other way around [9]. Telomere length has been proposed as a marker of biological age [9]. It isn't a direct measure of how long you'll live.
+- A genetic study in about 406,000 UK adults found that average and brisk walkers had longer telomeres, the protective caps on chromosomes that tend to shorten with age [9]. Its genetic analysis suggested that a faster pace may lead to longer telomeres, and not the other way around [9]. Telomere length has been proposed as a marker of biological age [9]. It isn't a direct measure of how long you'll live. (More on that in [does walking slow biological aging?](/learn/does-walking-slow-biological-aging/))
 
 Put together: your natural speed is a useful health signal, and adding brisk walking is a reasonable bet. But it's not proof that speed alone adds years.
 

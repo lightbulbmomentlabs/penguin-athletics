@@ -4,7 +4,7 @@ pillar: heart
 description: Walking lowers blood pressure and is linked to about 31% lower cardiovascular disease risk. How much, how fast, and how to start safely.
 answer: Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.
 published: 2026-11-06
-updated: 2026-11-25
+updated: 2026-12-15
 keywords: walking for heart health, is walking good for your heart, walking and heart disease, walking to lower cholesterol, walking and blood pressure, brisk walking heart benefits, how much walking for heart health, walking after a heart attack, walking and resting heart rate, walking for circulation, walking pace and heart disease, cardiac rehab walking
 pose: waddler-hyped
 gary: Your heart has been doing cardio since before you were born. The least you can do is take it outside.
@@ -128,6 +128,8 @@ A pooled study of more than 50,000 walkers in Britain found something similar [1
 The CDC counts walking at **2.5 miles per hour or faster** as moderate-intensity activity [12]. You don't need a speedometer, though. Try the talk test: at moderate intensity, you can talk but not sing [12].
 
 If you can only say a few words before you need a breath, you've reached vigorous intensity [12]. That's fine for some people, but you don't need it to help your heart.
+
+Want to mix fast and slow? See [interval walking: does it help your heart more?](/learn/interval-walking-does-it-help-your-heart-more/)
 
 ## Who benefits from walking for heart health?
 

@@ -4,6 +4,7 @@ pillar: weight
 description: Yes. A 10-minute walk after each meal lowered after-meal blood sugar about 12% more than one daily walk in a trial. Sooner after eating works best.
 answer: Yes. Trials show that walking soon after you eat lowers the blood sugar rise that follows a meal. In one trial of adults with type 2 diabetes, a 10-minute walk after each main meal lowered after-meal blood sugar about 12% more than a single daily 30-minute walk, and about 22% more after dinner.
 published: 2026-11-16
+updated: 2026-12-16
 keywords: walking after meals blood sugar, does walking after eating lower blood sugar, walk after dinner blood sugar, how long to walk after eating, post meal walk glucose, 10 minute walk after eating, best time to walk after eating, walking after meals type 2 diabetes, should I walk before or after eating, blood sugar spike after eating
 pose: waddler-hyped
 gary: The couch will still be there in 10 minutes. It's a couch. It has nowhere to be.
@@ -37,7 +38,7 @@ One honest caveat: the review rated the trials as having a high risk of bias, an
 
 Sooner seems better. In the same meta-analysis, the longer people waited between eating and exercising, the smaller the drop in blood sugar [2].
 
-The trials don't give a single perfect minute to start. In practice, that means heading out once you've finished eating rather than waiting an hour or two. If walking on a full stomach feels uncomfortable, start slow and pick up the pace as you go.
+The trials don't give a single perfect minute to start. In practice, that means heading out once you've finished eating rather than waiting an hour or two. If walking on a full stomach feels uncomfortable, start slow and pick up the pace as you go. (Walking after meals may help with bloating too: see [does walking help with bloating and digestion?](/learn/does-walking-help-with-bloating-and-digestion/))
 
 ## How long do you need to walk?
 

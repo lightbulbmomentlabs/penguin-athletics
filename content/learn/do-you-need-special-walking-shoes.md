@@ -4,6 +4,7 @@ pillar: basics
 description: No. Any comfortable, supportive shoe that doesn't cause blisters works for everyday walking. Fit and comfort matter more than the label.
 answer: No. For everyday walking, the NHS says any shoes or trainers that are comfortable, supportive, and don't cause blisters will do. Fit matters more than the label: studies suggest 63% to 72% of people wear shoes that don't match the length or width of their feet, and poor fit is linked to foot pain. Choose a pair that fits well and feels good, and save specialist walking shoes for long or rough routes.
 published: 2026-11-23
+updated: 2026-12-09
 keywords: do you need special walking shoes, best shoes for walking, walking shoes vs running shoes, can I walk in running shoes, how should walking shoes fit, how to choose walking shoes, when to replace walking shoes, walking in sneakers, minimalist shoes for walking, walking in heels to work, shoe size after pregnancy, comfortable shoes for walking
 pose: waddler-neutral
 gary: You own six pairs of sneakers and zero excuses. Pick one. Go.
@@ -61,7 +62,7 @@ The walkers built up gradually, adding more daily steps in the shoes each week [
 
 It might have. In a study of 49 women, arch height dropped and feet got longer between early pregnancy and about 19 weeks after birth [9]. The changes seemed to last, and the first pregnancy accounted for most of them [9].
 
-If your shoes started feeling tight or rubbing after having a baby, that could be why, so it's worth getting your feet measured again. Stroller walks are a great way to get moving postpartum, but check with your doctor or midwife before starting exercise during or after pregnancy.
+If your shoes started feeling tight or rubbing after having a baby, that could be why, so it's worth getting your feet measured again. Stroller walks are a great way to get moving postpartum, and [they may help your mood too](/learn/walking-and-postpartum-mood/), but check with your doctor or midwife before starting exercise during or after pregnancy.
 
 ## Try this: a 5-minute shoe fit check
 

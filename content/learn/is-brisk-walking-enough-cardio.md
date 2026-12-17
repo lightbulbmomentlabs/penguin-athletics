@@ -4,6 +4,7 @@ pillar: heart
 description: Yes. Brisk walking (2.5 mph or faster) counts as moderate cardio, and 150 minutes a week meets the U.S. guideline. Here's how to tell you're going fast enough.
 answer: Yes, for most people brisk walking is real cardio. The CDC counts walking at 2.5 miles per hour or faster as moderate-intensity activity, and 150 minutes a week of it meets the adult guideline. In trials, regular walking raised fitness and lowered blood pressure, so you don't need to run to get heart benefits.
 published: 2026-11-25
+updated: 2026-12-05
 keywords: is brisk walking enough cardio, is walking cardio, does walking count as cardio, brisk walking pace, how fast is brisk walking, brisk walking vs running, how much walking for cardio, walking cardio benefits, steps per minute brisk walk, is walking enough exercise, talk test walking, 150 minutes of walking a week
 pose: waddler-hyped
 gary: Cardio doesn't have to mean suffering. It just has to mean leaving the couch.
@@ -53,7 +54,7 @@ It seems to. In the meta-analysis of 18 studies, walking pace was a stronger pre
 
 A pooled study of more than 50,000 walkers in Britain found something similar [7]. Compared with slow walkers, people who said they walked at an average pace had a 24% lower risk of dying from cardiovascular disease, and brisk or fast walkers had a 21% lower risk [7]. Results didn't differ between men and women [7]. People rated their own pace, so treat this as a link, not proof.
 
-The authors suggested that picking up the pace could be a useful message when walking more often isn't realistic [7]. That's handy if your schedule is packed. If you want more on speed, see [walking speed and life expectancy](/learn/walking-speed-and-life-expectancy-what-s-the-link/).
+The authors suggested that picking up the pace could be a useful message when walking more often isn't realistic [7]. That's handy if your schedule is packed. If you want more on speed, see [walking speed and life expectancy](/learn/walking-speed-and-life-expectancy-what-s-the-link/). For specific speed targets, see [how fast should you walk for heart health?](/learn/how-fast-should-you-walk-for-heart-health/)
 
 ## How do you know you're walking briskly?
 

@@ -4,6 +4,7 @@ pillar: mind
 description: Walking can ease stress by calming your body's stress response and giving your mind a break. A 20 to 30 minute walk, ideally somewhere green, is a good start.
 answer: Walking seems to ease stress in a few ways. Regular physical activity reduces psychological distress in trials, and active people tend to have a healthier daily cortisol rhythm. Time outdoors adds to it: in one study, 20 to 30 minutes in nature gave the biggest drop in the stress hormone cortisol for the time spent.
 published: 2026-11-14
+updated: 2026-12-04
 keywords: how does walking reduce stress, walking for stress relief, does walking reduce stress, walking and cortisol, walking to relieve stress, nature walk stress, how long to walk for stress, exercise and stress, walking and mental health, forest bathing stress, stress walk
 pose: waddler-neutral
 gary: Your inbox will still be there in 20 minutes. Sadly. Go anyway.
@@ -31,7 +32,7 @@ A large 2023 umbrella review pulled together 97 reviews covering 1,039 trials an
 
 Walking-specific research is thinner. A 2018 scoping review of walking and mental health found that the evidence for psychological stress varied in how much there was and how well walking worked [3]. Importantly, it found no harmful effects of walking [3]. So the honest summary is: exercise reliably helps with distress, and walking is the easiest way most people can get it, but more walking-only studies are needed.
 
-If anxiety is the bigger issue for you, our article on [whether walking helps anxiety](/learn/does-walking-help-anxiety/) goes deeper.
+If anxiety is the bigger issue for you, our article on [whether walking helps anxiety](/learn/does-walking-help-anxiety/) goes deeper. If it's work stress that never lets up, see [whether walking helps you recover from burnout](/learn/walking-for-burnout-recovery/).
 
 ## How does walking calm your stress response?
 

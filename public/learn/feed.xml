@@ -6,7 +6,14 @@
   <atom:link href="https://penguinathletics.com/learn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Evidence-based guides to the health benefits of walking.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Can walking help you recover from burnout?</title>
+    <link>https://penguinathletics.com/learn/walking-for-burnout-recovery/</link>
+    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-for-burnout-recovery/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Walking can help with burnout, mostly with the exhaustion part. Reviews link physical activity to less emotional exhaustion, and in one trial a 15-minute lunchtime park walk was linked to better focus and less fatigue that afternoon. But the trial evidence is mixed, and walking can&#x27;t fix the work stress that causes burnout.</description>
+  </item>
   <item>
     <title>Incline walking: does it burn more calories?</title>
     <link>https://penguinathletics.com/learn/incline-walking-does-it-burn-more-calories/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://penguinathletics.com/learn/walking-heart-health/</guid>
     <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     <description>Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.</description>
-  </item>
-  <item>
-    <title>Walking basics: the complete beginner&#x27;s guide</title>
-    <link>https://penguinathletics.com/learn/walking-basics/</link>
-    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-basics/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-    <description>Adults need at least 150 minutes of moderate activity a week, and brisk walking counts. That&#x27;s about 30 minutes a day, five days a week, at a pace where you can talk but not sing. If you&#x27;re starting from zero, any amount helps, so begin small and build up gradually.</description>
   </item>
 </channel>
 </rss>

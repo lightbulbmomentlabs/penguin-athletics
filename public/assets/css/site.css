@@ -1197,7 +1197,7 @@ body:has(#tone-unfiltered:checked) .mega .t-unfiltered, body:has(#tone-spicy:che
 .rules-list { display: grid; gap: 12px; margin: 26px 0 0; padding: 0; list-style: none; }
 .rules-list li { position: relative; padding: 16px 18px 16px 58px; border: 3px solid #fff; border-radius: var(--radius-sm); font-weight: 600; }
 .rules-list li::before { content: "✓"; position: absolute; left: 14px; top: 12px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-weight: 800; }
-.rules-list li:nth-child(4)::before { content: "✕"; background: var(--coral); }
+.rules-list li:nth-child(3)::before { content: "✕"; background: var(--coral); }
 @media (min-width: 800px) { .rules-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rules-list li:last-child { grid-column: 1 / -1; } }
 
 .creator-faq { background: var(--paper); }

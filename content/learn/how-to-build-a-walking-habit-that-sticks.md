@@ -4,6 +4,7 @@ pillar: basics
 description: Walk at the same time and place most days, keep it simple and enjoyable, and expect it to take about two months or more to feel automatic.
 answer: Tie your walk to a cue you hit every day, like finishing lunch, and repeat it in the same way until it runs on autopilot. In studies, new health habits took a median of about 59 to 66 days to form, with a huge range from person to person. Consistency, simplicity, and enjoying the walk itself matter more than willpower.
 published: 2026-11-28
+updated: 2026-12-13
 keywords: how to build a walking habit, how to make walking a habit, how long does it take to form a habit, walking habit tips, how to stay consistent with walking, how to stick to exercise, habit stacking walking, walking routine, walking motivation, how to keep walking every day, how to walk more consistently, exercise habit formation
 pose: waddler-hyped
 gary: Motivation is a situationship. Habits actually show up.
@@ -112,7 +113,7 @@ This follows the habit research above: one cue, the same walk, repeated most day
 6. **Grow it slowly.** Once it feels automatic, add a few minutes. Work toward the guideline of at least 150 minutes a week of moderate activity [9].
 7. **Plan for disruptions.** Holidays, travel, and bad weather will happen. Pick a backup cue, like a walk around your building or a few laps at home.
 
-That 150-minute goal also applies during pregnancy and after giving birth [9]. If you're pregnant or postpartum, check with your doctor or midwife before you start or change a routine. For more on why the habit is worth it, see our [walking basics guide](/learn/walking-basics/).
+That 150-minute goal also applies during pregnancy and after giving birth [9]. If you're pregnant or postpartum, check with your doctor or midwife before you start or change a routine. After a birth, our guide to [walking after having a baby](/learn/walking-after-having-a-baby-when-and-how-to-start/) covers when and how to begin. For more on why the habit is worth it, see our [walking basics guide](/learn/walking-basics/).
 
 ## When should you talk to your doctor?
 

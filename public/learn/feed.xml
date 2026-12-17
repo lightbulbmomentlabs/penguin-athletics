@@ -6,7 +6,14 @@
   <atom:link href="https://penguinathletics.com/learn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Evidence-based guides to the health benefits of walking.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Walking and breast cancer risk: what does the research say?</title>
+    <link>https://penguinathletics.com/learn/walking-and-breast-cancer-risk-what-the-research-says/</link>
+    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-and-breast-cancer-risk-what-the-research-says/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Being active is linked to a modestly lower risk of breast cancer, both before and after menopause. In a pooled study of 547,601 premenopausal women, the most active had a 10% lower risk than the least active, and in a large study of postmenopausal women who only walked, 7 or more hours a week was linked to a 14% lower risk than 3 hours or less. Walking helps your odds, but it can&#x27;t replace screening or cancel out risks like family history.</description>
+  </item>
   <item>
     <title>Incline walking: does it burn more calories?</title>
     <link>https://penguinathletics.com/learn/incline-walking-does-it-burn-more-calories/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://penguinathletics.com/learn/walking-heart-health/</guid>
     <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     <description>Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.</description>
-  </item>
-  <item>
-    <title>Walking basics: the complete beginner&#x27;s guide</title>
-    <link>https://penguinathletics.com/learn/walking-basics/</link>
-    <guid isPermaLink="true">https://penguinathletics.com/learn/walking-basics/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-    <description>Adults need at least 150 minutes of moderate activity a week, and brisk walking counts. That&#x27;s about 30 minutes a day, five days a week, at a pace where you can talk but not sing. If you&#x27;re starting from zero, any amount helps, so begin small and build up gradually.</description>
   </item>
 </channel>
 </rss>

@@ -54,7 +54,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [ ] walking-vs-hiit-for-weight-loss | weight | Walking vs HIIT for weight loss
 - [ ] does-walking-slow-biological-aging | longevity | Does walking slow biological aging?
 - [ ] walking-after-having-a-baby-when-and-how-to-start | basics | Walking after having a baby: when and how to start
-- [ ] walking-and-seasonal-depression | mind | Walking and seasonal depression
+- [x] walking-and-seasonal-depression | mind | Walking and seasonal depression
 - [ ] interval-walking-does-it-help-your-heart-more | heart | Interval walking: does it help your heart more?
 - [ ] does-walking-help-with-bloating-and-digestion | weight | Does walking help with bloating and digestion?
 - [ ] walking-and-healthy-aging-in-women | longevity | Walking and healthy aging in women

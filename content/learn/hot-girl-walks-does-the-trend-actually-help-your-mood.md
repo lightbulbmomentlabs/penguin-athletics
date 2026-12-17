@@ -4,6 +4,7 @@ pillar: mind
 description: Probably, yes. Even 10-minute walks lift mood in studies, and a review of 75 trials found walking eased depression and anxiety symptoms.
 answer: Probably, yes, though no one has studied the hot girl walk by name. Walks as short as 10 to 15 minutes reliably lift mood in experiments, and a 2024 review of 75 trials found regular walking reduced depression and anxiety symptoms in adults. The gratitude and playlist parts may add a little, but the walking does most of the work.
 published: 2026-11-24
+updated: 2026-12-03
 keywords: hot girl walk, hot girl walk benefits, does the hot girl walk work, hot girl walk mood, walking for mood, does walking improve mood, walking and mental health, gratitude walk, walking with music mood, hot girl walk tiktok, walking to feel better
 pose: waddler-hyped
 gary: The hot girl walk works. The hot girl scroll from your bed does not. I've tested both.
@@ -51,7 +52,7 @@ Often, yes, though any walk counts. In a study of 35 active young women (average
 
 Green space may add something extra. In one experiment, healthy adults who took a 90-minute walk in a natural area ruminated less afterward, meaning they spent less time stuck replaying negative thoughts [9]. People who walked for 90 minutes in an urban setting didn't get that benefit [9].
 
-Still, the 2024 review found indoor walking helped mood symptoms too [5]. A walking pad or a mall loop on a rainy day is still a real walk.
+Still, the 2024 review found indoor walking helped mood symptoms too [5]. A [walking pad](/learn/walking-pad-at-your-desk-is-it-worth-it/) or a mall loop on a rainy day is still a real walk.
 
 ## Is a hot girl walk with friends just as good?
 

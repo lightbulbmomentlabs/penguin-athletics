@@ -4,6 +4,7 @@ pillar: mind
 description: It may help. Exercise eases PMS symptoms in trials, but walking alone is barely tested. What the research says and how to try it.
 answer: It may help. A 2020 review of trials found that exercise of at least 8 weeks reduced overall PMS symptoms, including psychological ones, though most trials had a high risk of bias. Walking itself has hardly been tested on its own for PMS mood swings, so treat it as a low-cost thing to try, not a proven fix.
 published: 2026-11-29
+updated: 2026-12-18
 keywords: can walking help PMS, walking for PMS, PMS mood swings, exercise for PMS, does exercise help PMS, how to ease PMS mood swings, PMS irritability, walking before period, PMS anxiety exercise, PMDD symptoms, natural ways to manage PMS
 pose: couch-slumped
 gary: Your calendar knows what week it is. Your couch does too. Only one of them should get a vote.
@@ -59,7 +60,7 @@ Because the downside is small and walking has other things going for it. It's ae
 
 Walking has also been studied for mood outside of PMS. If low mood or worry is what hits you hardest, read [does walking help anxiety?](/learn/does-walking-help-anxiety/), [is walking good for depression?](/learn/is-walking-good-for-depression/), and [how walking reduces stress](/learn/how-walking-reduces-stress/). Those findings aren't about your cycle, so don't assume they carry over exactly.
 
-If PMS wrecks your nights, we've also covered [whether walking helps you sleep](/learn/does-walking-help-you-sleep-better/).
+If PMS wrecks your nights, we've also covered [whether walking helps you sleep](/learn/does-walking-help-you-sleep-better/). And if cramps are the bigger problem, see [can walking ease period cramps?](/learn/can-walking-ease-period-cramps/)
 
 ## How to try walking for PMS mood swings
 

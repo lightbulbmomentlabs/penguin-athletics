@@ -4,7 +4,7 @@ pillar: mind
 description: Walking can ease depression and anxiety symptoms, lift your mood, and help you sleep. What the research shows, how fast it works, and how to start.
 answer: Walking is good for your mental health. A 2024 review of 75 trials found that walking reduced symptoms of depression and anxiety in adults, and people who move more tend to have a lower risk of depression. Walking works best alongside therapy or medication when you need them, not instead of them.
 published: 2026-11-06
-updated: 2026-11-29
+updated: 2026-12-21
 keywords: walking and mental health, does walking help depression, walking for anxiety, walking for stress, walking and mood, walking and sleep, nature walk mental health, how much walking for depression, steps and depression, walking for creativity, benefits of walking for the brain
 pose: couch-resting
 gary: Your feed will still be a mess in 20 minutes. Go walk first, then doomscroll with a clearer head.
@@ -70,6 +70,8 @@ The Physical Activity Guidelines describe two kinds of anxiety relief. Right aft
 
 There is less research on stress as its own outcome. The closest measure, psychological distress, improved with physical activity in the large overview [7]. For how walking may calm the stress response, and how long a stress walk should be, see [how walking reduces stress](/learn/how-walking-reduces-stress/).
 
+If work stress has tipped into constant exhaustion, read [can walking help you recover from burnout?](/learn/walking-for-burnout-recovery/)
+
 For a closer look at worry, panic, and what to try on an anxious day, read [does walking help anxiety?](/learn/does-walking-help-anxiety/)
 
 Moods that dip before your period are a separate question. We looked at [whether walking can ease PMS mood swings](/learn/can-walking-ease-pms-mood-swings/).
@@ -115,6 +117,8 @@ This was one small study, so don't treat it as the final word. But if you have a
 Again, both work. The walking review found benefits for group walking and for walking alone [2].
 
 A review of outdoor walking groups included 42 studies with 1,843 people [12]. Walking groups reduced depression scores, and the studies reported no notable harmful side effects [12]. Walking with others also gives you something many people need when they're struggling: a bit of connection, and someone expecting you to show up.
+
+For more on how friends and groups change your walks, see [does walking with friends help more?](/learn/social-walking-does-walking-with-friends-help-more/)
 
 Curious whether the TikTok version lives up to the hype? We broke down the research behind [hot girl walks and your mood](/learn/hot-girl-walks-does-the-trend-actually-help-your-mood/).
 

@@ -4,6 +4,7 @@ pillar: weight
 description: Yes. A 10% treadmill incline roughly doubles the extra energy walking uses compared with flat ground at the same pace. Here's what the studies show.
 answer: Yes. In one lab study, walking up a 5% incline used about 52% more energy than flat walking at the same pace, and a 10% incline used about 113% more. For a 70 kg (154 lb) person, 30 minutes on a 6% to 10% grade works out to roughly 245 calories, compared with about 168 on flat ground at a brisk pace.
 published: 2026-12-01
+updated: 2026-12-15
 keywords: incline walking calories, does incline walking burn more calories, treadmill incline calories, walking uphill calories, 12-3-30 calories, incline walking vs flat walking, incline walking vs running, does holding the treadmill rails burn fewer calories, best treadmill incline for walking, walking downhill calories, incline walking knees
 pose: waddler-hyped
 gary: The treadmill has an up arrow. You've been ignoring it like a text from your ex.
@@ -94,7 +95,7 @@ Start lower than you think and build up. Try this:
 2. **Slow down as you go up.** You don't need to keep your flat-ground speed. A slower pace on a steeper incline can match the effort with less knee loading [9].
 3. **Use the talk test.** At moderate intensity, you can talk but not sing. At vigorous intensity, you can't say more than a few words without pausing for breath [6].
 4. **Stand tall if you hold the rails.** Light support is fine. Leaning back takes away much of the extra effort [8].
-5. **Try intervals.** Alternate a few minutes at a steeper incline with a few minutes flatter. It's easier to stick with than a full 30 minutes at 12%.
+5. **Try intervals.** Alternate a few minutes at a steeper incline with a few minutes flatter. It's easier to stick with than a full 30 minutes at 12%. For the research on fast-slow walking, see [interval walking: does it help your heart more?](/learn/interval-walking-does-it-help-your-heart-more/)
 6. **Count the minutes, not just the calories.** The CDC recommends 150 minutes a week of moderate activity like brisk walking, or 75 minutes of vigorous activity [11]. Steeper walks can count toward the vigorous side [4][6].
 
 Calorie numbers are only part of the story. Walking helps your heart, blood sugar, and mood whatever your weight does. Our guide to [walking for weight loss](/learn/walking-weight-loss/) covers what to expect, and [is brisk walking enough cardio?](/learn/is-brisk-walking-enough-cardio/) explains why flat walking still counts.

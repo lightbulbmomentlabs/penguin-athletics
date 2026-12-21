@@ -42,24 +42,24 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [x] can-walking-ease-pms-mood-swings | mind | Can walking ease PMS mood swings?
 - [x] the-12-3-30-workout-is-incline-walking-good-cardio | heart | The 12-3-30 workout: is incline walking good cardio?
 - [x] incline-walking-does-it-burn-more-calories | weight | Incline walking: does it burn more calories?
-- [ ] walking-and-bone-density-in-women | longevity | Walking and bone density in women
-- [ ] walking-pad-at-your-desk-is-it-worth-it | basics | Walking pad at your desk: is it worth it?
-- [ ] walking-for-burnout-recovery | mind | Walking for burnout recovery
-- [ ] how-fast-should-you-walk-for-heart-health | heart | How fast should you walk for heart health?
-- [ ] walking-and-pcos-what-the-research-says | weight | Walking and PCOS: what the research says
-- [ ] walking-and-breast-cancer-risk-what-the-research-says | longevity | Walking and breast cancer risk: what the research says
-- [ ] walking-while-pregnant-what-to-know | basics | Walking while pregnant: what to know
-- [ ] walking-and-postpartum-mood | mind | Walking and postpartum mood
-- [ ] does-walking-lower-your-resting-heart-rate | heart | Does walking lower your resting heart rate?
-- [ ] walking-vs-hiit-for-weight-loss | weight | Walking vs HIIT for weight loss
-- [ ] does-walking-slow-biological-aging | longevity | Does walking slow biological aging?
-- [ ] walking-after-having-a-baby-when-and-how-to-start | basics | Walking after having a baby: when and how to start
-- [ ] walking-and-seasonal-depression | mind | Walking and seasonal depression
-- [ ] interval-walking-does-it-help-your-heart-more | heart | Interval walking: does it help your heart more?
-- [ ] does-walking-help-with-bloating-and-digestion | weight | Does walking help with bloating and digestion?
-- [ ] walking-and-healthy-aging-in-women | longevity | Walking and healthy aging in women
-- [ ] can-walking-ease-period-cramps | basics | Can walking ease period cramps?
-- [ ] social-walking-does-walking-with-friends-help-more | mind | Social walking: does walking with friends help more?
+- [x] walking-and-bone-density-in-women | longevity | Walking and bone density in women
+- [x] walking-pad-at-your-desk-is-it-worth-it | basics | Walking pad at your desk: is it worth it?
+- [x] walking-for-burnout-recovery | mind | Walking for burnout recovery
+- [x] how-fast-should-you-walk-for-heart-health | heart | How fast should you walk for heart health?
+- [x] walking-and-pcos-what-the-research-says | weight | Walking and PCOS: what the research says
+- [x] walking-and-breast-cancer-risk-what-the-research-says | longevity | Walking and breast cancer risk: what the research says
+- [x] walking-while-pregnant-what-to-know | basics | Walking while pregnant: what to know
+- [x] walking-and-postpartum-mood | mind | Walking and postpartum mood
+- [x] does-walking-lower-your-resting-heart-rate | heart | Does walking lower your resting heart rate?
+- [x] walking-vs-hiit-for-weight-loss | weight | Walking vs HIIT for weight loss
+- [x] does-walking-slow-biological-aging | longevity | Does walking slow biological aging?
+- [x] walking-after-having-a-baby-when-and-how-to-start | basics | Walking after having a baby: when and how to start
+- [x] walking-and-seasonal-depression | mind | Walking and seasonal depression
+- [x] interval-walking-does-it-help-your-heart-more | heart | Interval walking: does it help your heart more?
+- [x] does-walking-help-with-bloating-and-digestion | weight | Does walking help with bloating and digestion?
+- [x] walking-and-healthy-aging-in-women | longevity | Walking and healthy aging in women
+- [x] can-walking-ease-period-cramps | basics | Can walking ease period cramps?
+- [x] social-walking-does-walking-with-friends-help-more | mind | Social walking: does walking with friends help more?
 - [ ] is-30-minutes-of-walking-a-day-enough-for-your-heart | heart | Is 30 minutes of walking a day enough for your heart?
 - [ ] walking-and-hormones-cortisol-insulin-and-more | weight | Walking and hormones: cortisol, insulin, and more
 - [ ] steps-per-day-for-women-whats-realistic | longevity | Steps per day for women: what's realistic?

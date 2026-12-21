@@ -4,7 +4,7 @@ pillar: longevity
 description: About 7,000 steps a day is linked to a 47% lower risk of early death than 2,000. What research says about steps, speed, the brain, and aging well.
 answer: People who walk more tend to live longer. In a 2025 review of 57 studies, 7,000 steps a day was linked to a 47% lower risk of early death compared with 2,000 steps, and the benefits started to level off around 5,000 to 7,000 steps. Most of this evidence is observational, so it shows a strong link rather than proof, but walking is also linked to lower dementia risk and better function as you age.
 published: 2026-11-06
-updated: 2026-11-27
+updated: 2026-12-17
 keywords: walking and longevity, does walking help you live longer, steps a day to live longer, walking and life expectancy, 10000 steps a day myth, walking speed and life expectancy, walking and dementia risk, walking for older adults, how many steps a day for seniors, sitting time and mortality, walking habit, daily steps and mortality
 pose: waddler-celebrating
 gary: Your future self is begging you to touch grass. Literally. Go outside.
@@ -26,7 +26,7 @@ Most studies on walking and lifespan are **observational**. Researchers measure 
 
 With that caveat, the evidence is large and points in one direction.
 
-A 2025 review in *The Lancet Public Health* pooled 57 studies from 35 groups of people around the world [1]. Compared with 2,000 steps a day, walking **7,000 steps a day** was linked to a **47% lower risk of death** from any cause during the studies [1]. The same step count was also linked to a 25% lower risk of developing heart disease and a 37% lower risk of dying from cancer [1]. The researchers rated the certainty of the evidence as moderate for most outcomes [1].
+A 2025 review in *The Lancet Public Health* pooled 57 studies from 35 groups of people around the world [1]. Compared with 2,000 steps a day, walking **7,000 steps a day** was linked to a **47% lower risk of death** from any cause during the studies [1]. The same step count was also linked to a 25% lower risk of developing heart disease and a 37% lower risk of dying from cancer [1]. The researchers rated the certainty of the evidence as moderate for most outcomes [1]. (For one cancer many women ask about, see [walking and breast cancer risk](/learn/walking-and-breast-cancer-risk-what-the-research-says/).)
 
 An earlier analysis pooled raw data from 15 studies and more than 47,000 adults [2]. The people in the most active quarter, with a median of about 10,900 steps a day, had a 53% lower risk of dying during follow-up than people in the least active quarter, who took about 3,550 steps [2].
 
@@ -169,7 +169,7 @@ Your doctor or a physical therapist can help you set a safe starting point, sugg
 
 ### Is it ever too late to start walking?
 
-The research suggests no. Older adults saw lower risk with more steps, and the curve flattened at a lower step count for adults 60 and older [2]. Even small increases from a low starting point were linked to benefits [2][3]. (More in [is it too late to start walking at 60?](/learn/is-it-too-late-to-start-walking-at-60/)) And if you're younger, the habits you build now count too: see [does walking in your 20s and 30s pay off later?](/learn/does-walking-in-your-20s-and-30s-pay-off-later/)
+The research suggests no. Older adults saw lower risk with more steps, and the curve flattened at a lower step count for adults 60 and older [2]. Even small increases from a low starting point were linked to benefits [2][3]. (More in [is it too late to start walking at 60?](/learn/is-it-too-late-to-start-walking-at-60/)) And if you're younger, the habits you build now count too: see [does walking in your 20s and 30s pay off later?](/learn/does-walking-in-your-20s-and-30s-pay-off-later/). For research on women specifically, see [does walking help women age well?](/learn/walking-and-healthy-aging-in-women/)
 
 ### Can you walk too much?
 

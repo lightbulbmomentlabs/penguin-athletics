@@ -4,7 +4,7 @@ pillar: weight
 description: Walking alone usually brings modest weight loss, about 1.3 kg over 16 weeks in trials, but it helps blood sugar and steady weight. Here's what to expect.
 answer: Walking on its own usually leads to modest weight loss. In a review of pedometer-based walking programs with no diet changes, people lost about 1.3 kg (roughly 3 pounds) over a median of 16 weeks. Walking does more when paired with changes in eating, and it helps prevent weight gain and improves blood sugar and insulin sensitivity whatever the scale says.
 published: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-06
 keywords: walking for weight loss, can walking help you lose weight, how much walking to lose weight, walking after meals blood sugar, walking and belly fat, walking and visceral fat, calories burned walking, walking to keep weight off, walking and insulin resistance, walking and type 2 diabetes risk, does walking make you hungry
 pose: waddler-neutral
 gary: Your couch called. It says you two need some space.
@@ -114,6 +114,8 @@ The evidence here is encouraging. Walking seems to help both by improving how yo
 ### Insulin sensitivity
 
 Insulin is the hormone that helps move sugar from your blood into your cells. When your body responds well to insulin, that's called good insulin sensitivity. The U.S. guidelines say insulin sensitivity can improve after just a single session of physical activity [1]. For people who already have type 2 diabetes, physical activity helps control blood sugar [1].
+
+Insulin resistance is also a big part of PCOS. For what the research says there, see [walking and PCOS](/learn/walking-and-pcos-what-the-research-says/).
 
 ### Diabetes risk
 

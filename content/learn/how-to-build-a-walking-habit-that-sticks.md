@@ -4,6 +4,7 @@ pillar: basics
 description: Walk at the same time and place most days, keep it simple and enjoyable, and expect it to take about two months or more to feel automatic.
 answer: Tie your walk to a cue you hit every day, like finishing lunch, and repeat it in the same way until it runs on autopilot. In studies, new health habits took a median of about 59 to 66 days to form, with a huge range from person to person. Consistency, simplicity, and enjoying the walk itself matter more than willpower.
 published: 2026-11-28
+updated: 2026-12-21
 keywords: how to build a walking habit, how to make walking a habit, how long does it take to form a habit, walking habit tips, how to stay consistent with walking, how to stick to exercise, habit stacking walking, walking routine, walking motivation, how to keep walking every day, how to walk more consistently, exercise habit formation
 pose: waddler-hyped
 gary: Motivation is a situationship. Habits actually show up.
@@ -79,6 +80,8 @@ The effect faded over time, especially after Thanksgiving [5]. Still, 61% of par
 ## Does walking with other people help?
 
 It can. A review of 42 studies with 1,843 people looked at outdoor walking groups [6]. It concluded that walking groups are effective and safe, with **good adherence** [6]. Group walkers also saw lower blood pressure and resting heart rate and better mood scores [6].
+
+Curious whether company beats going solo? We dug into that in [does walking with friends help more?](/learn/social-walking-does-walking-with-friends-help-more/)
 
 A little friendly rivalry may help too. In a trial of 602 adults tracking their steps, a game with points and levels raised daily steps more than tracking alone [7]. The competition version worked best, adding about **920 steps a day** compared with the control group [7]. Most participants were men, and the boost shrank once the game ended [7].
 

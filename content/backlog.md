@@ -60,7 +60,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [x] walking-and-healthy-aging-in-women | longevity | Walking and healthy aging in women
 - [x] can-walking-ease-period-cramps | basics | Can walking ease period cramps?
 - [x] social-walking-does-walking-with-friends-help-more | mind | Social walking: does walking with friends help more?
-- [ ] is-30-minutes-of-walking-a-day-enough-for-your-heart | heart | Is 30 minutes of walking a day enough for your heart?
+- [x] is-30-minutes-of-walking-a-day-enough-for-your-heart | heart | Is 30 minutes of walking a day enough for your heart?
 - [ ] walking-and-hormones-cortisol-insulin-and-more | weight | Walking and hormones: cortisol, insulin, and more
 - [ ] steps-per-day-for-women-whats-realistic | longevity | Steps per day for women: what's realistic?
 - [ ] walking-at-night-safely | basics | Walking at night safely

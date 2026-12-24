@@ -4,7 +4,7 @@ pillar: heart
 description: Yes. Brisk walking (2.5 mph or faster) counts as moderate cardio, and 150 minutes a week meets the U.S. guideline. Here's how to tell you're going fast enough.
 answer: Yes, for most people brisk walking is real cardio. The CDC counts walking at 2.5 miles per hour or faster as moderate-intensity activity, and 150 minutes a week of it meets the adult guideline. In trials, regular walking raised fitness and lowered blood pressure, so you don't need to run to get heart benefits.
 published: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-22
 keywords: is brisk walking enough cardio, is walking cardio, does walking count as cardio, brisk walking pace, how fast is brisk walking, brisk walking vs running, how much walking for cardio, walking cardio benefits, steps per minute brisk walk, is walking enough exercise, talk test walking, 150 minutes of walking a week
 pose: waddler-hyped
 gary: Cardio doesn't have to mean suffering. It just has to mean leaving the couch.
@@ -38,7 +38,7 @@ Walkers also saw small drops in waist size, weight, and body fat [3]. Walking di
 
 Long-term studies point the same way. A meta-analysis of 18 studies with nearly 460,000 people found that those who walked the most had a 31% lower risk of cardiovascular disease than those who walked the least [4]. The results held for both men and women [4].
 
-Another review found that about 30 minutes of walking a day, 5 days a week, was linked to a 19% lower risk of coronary heart disease [5]. The risk kept dropping as walking went up [5]. These are observational studies, so they show strong links, not proof.
+Another review found that about 30 minutes of walking a day, 5 days a week, was linked to a 19% lower risk of coronary heart disease [5]. The risk kept dropping as walking went up [5]. These are observational studies, so they show strong links, not proof. For more on that daily number, see [is 30 minutes of walking a day enough for your heart?](/learn/is-30-minutes-of-walking-a-day-enough-for-your-heart/)
 
 ## Is walking as good as harder workouts?
 

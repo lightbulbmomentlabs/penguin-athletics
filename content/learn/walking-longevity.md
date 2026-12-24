@@ -4,7 +4,7 @@ pillar: longevity
 description: About 7,000 steps a day is linked to a 47% lower risk of early death than 2,000. What research says about steps, speed, the brain, and aging well.
 answer: People who walk more tend to live longer. In a 2025 review of 57 studies, 7,000 steps a day was linked to a 47% lower risk of early death compared with 2,000 steps, and the benefits started to level off around 5,000 to 7,000 steps. Most of this evidence is observational, so it shows a strong link rather than proof, but walking is also linked to lower dementia risk and better function as you age.
 published: 2026-11-06
-updated: 2026-12-17
+updated: 2026-12-24
 keywords: walking and longevity, does walking help you live longer, steps a day to live longer, walking and life expectancy, 10000 steps a day myth, walking speed and life expectancy, walking and dementia risk, walking for older adults, how many steps a day for seniors, sitting time and mortality, walking habit, daily steps and mortality
 pose: waddler-celebrating
 gary: Your future self is begging you to touch grass. Literally. Go outside.
@@ -30,7 +30,7 @@ A 2025 review in *The Lancet Public Health* pooled 57 studies from 35 groups of 
 
 An earlier analysis pooled raw data from 15 studies and more than 47,000 adults [2]. The people in the most active quarter, with a median of about 10,900 steps a day, had a 53% lower risk of dying during follow-up than people in the least active quarter, who took about 3,550 steps [2].
 
-For a deeper dive on step targets, see [how many steps a day to live longer](/learn/how-many-steps-a-day-to-live-longer/).
+For a deeper dive on step targets, see [how many steps a day to live longer](/learn/how-many-steps-a-day-to-live-longer/) and [what's a realistic step count for women](/learn/steps-per-day-for-women-whats-realistic/).
 
 ## How many steps a day do you need?
 

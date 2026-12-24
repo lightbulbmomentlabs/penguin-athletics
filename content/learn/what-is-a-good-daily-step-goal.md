@@ -4,6 +4,7 @@ pillar: basics
 description: For most adults, about 7,000 to 10,000 steps a day is a strong goal. But the best goal starts from what you walk now. Here's how to pick yours.
 answer: There's no single magic number. Large studies link about 7,000 steps a day to much lower health risks than 2,000, with benefits leveling off around 6,000 to 8,000 steps for adults 60 and older and 8,000 to 10,000 for younger adults. The best personal goal starts from your current daily average and climbs a little at a time.
 published: 2026-11-09
+updated: 2026-12-24
 keywords: what is a good daily step goal, how many steps should I walk a day, good step count per day, is 7000 steps a day enough, daily step goal for beginners, how to set a step goal, average steps per day, step goal by age, how many steps is sedentary, do I need 10000 steps a day, how to increase daily steps
 pose: waddler-hyped
 gary: Your step goal should be a number. "Eventually" is not a number.
@@ -54,7 +55,7 @@ Researchers have used a rough scale to describe step counts in healthy adults [4
 
 This scale is a description, not a grade. The same researchers noted that 10,000 steps a day may not be realistic for some groups, including older adults and people living with chronic health conditions [4]. They suggested goals based on step-by-step increases from where a person starts instead [4].
 
-A later review by an international group of experts found that healthy adults typically take anywhere from **4,000 to 18,000 steps a day** [5]. That's a huge range, which is one more reason a one-size goal doesn't fit everyone.
+A later review by an international group of experts found that healthy adults typically take anywhere from **4,000 to 18,000 steps a day** [5]. That's a huge range, which is one more reason a one-size goal doesn't fit everyone. (For what women typically walk, see [steps per day for women](/learn/steps-per-day-for-women-whats-realistic/).)
 
 ## How do you pick your own step goal?
 

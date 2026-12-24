@@ -136,7 +136,7 @@
     </div>
   </div>
   <div class="wrap prose">
-    <p class="updated">Last updated: December 22, 2026</p>
+    <p class="updated">Last updated: December 24, 2026</p>
 
     <h2>Who we are</h2>
     <p>The Penguin app (“the app”) and this website are published by Lightbulb Moment Labs, Inc. (“we,” “us”). Questions about this policy: <a href="mailto:gary@penguinathletics.com">gary@penguinathletics.com</a>.</p>
@@ -150,7 +150,7 @@
           <li><strong>Ad measurement</strong> (on unless you turn off usage stats): app opens, finishing setup, and trial or subscription starts, to Meta, so we know which of our ads work. Your advertising ID goes too only if you allow tracking when Apple asks.</li>
           <li><strong>Gary's fresh lines</strong> (only if you say yes): rough goal progress, to Anthropic's AI. Hype also sends today's step numbers to our server, and ElevenLabs voices the finished line.</li>
           <li><strong>Races</strong> (only if you join one): your step count for that race, on our server, for the other racers to see.</li>
-          <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, on our server.</li>
+          <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, plus your furthest Belly Slide of the day, on our server.</li>
           <li><strong>Waddles</strong> (only if you create or join one): a progress summary, on our server.</li>
           <li><strong>Weather in his sky</strong> (only if you turn it on): your approximate location, to Apple Weather only.</li>
         </ul>
@@ -212,11 +212,13 @@
       <li>your penguin's name, body, and outfit;</li>
       <li>when it last saw you walk (a date, not your steps);</li>
       <li>the stickers your penguin has found;</li>
-      <li>roasts and cheers between penguins (who sent which kind to whom, and when), kept for 7 days;</li>
+      <li>hypes, high-flippers, bumps, and dances between penguins (who sent which kind to whom, and when), kept for 7 days. These are preset actions, so nobody can type a message. Older versions of the app call hypes “roasts”;</li>
+      <li>your furthest Belly Slide of the day, in meters;</li>
       <li>a random ID for your penguin, made from a secret kept in your iCloud Keychain so a new phone keeps the same penguin.</li>
     </ul>
     <p>When you walk your penguin around the ice with the joystick, other people with the Rookery open see it move in real time. To do that, the app sends our server your penguin's spot on the ice (not your real location), the way it's facing, and how fast it's walking, a few times a second, only while the Rookery is open. The server passes it on and doesn't keep it: it's gone when you close the Rookery. Others can tell from this that you're in the app right now.</p>
     <p>Everyone using the app can see your penguin's name, body, and outfit. Names go through a filter, and some are checked by Anthropic's AI, before they're shown. Names that don't pass show as a number instead.</p>
+    <p>Belly Slide has a daily leaderboard. Your furthest slide shows there with your penguin's name, body, and outfit. To show your friends' slides, the app also sends our server their Rookery IDs, which it uses for that lookup and doesn't keep. Your steps and how many slides you've earned aren't sent. Slides are deleted after about a week, or when you leave the Rookery. If you haven't joined the Rookery, you can still play and nothing goes to the leaderboard.</p>
     <p>If you don't walk for 7 days, your penguin is hidden until you're back. Penguins that haven't been seen for 90 days are deleted. You can leave anytime in Settings, which deletes your penguin from our server.</p>
     <p>If you report a penguin, we store the report (which penguin, when, and a random ID for your install) for up to 60 days so we can review it.</p>
 
@@ -250,10 +252,10 @@
     <p>If you use the Apple Watch app, your steps, walks, and your penguin's state sync between your iPhone and your watch over Apple's own connection between them. Nothing extra goes to our servers. Walks you start on the watch are saved to Apple Health on your devices.</p>
 
     <h3>Notifications</h3>
-    <p>Notifications are optional. The app uses them for goal celebrations, gentle reminders, waddle pokes and new waddle members, Rookery roasts and cheers, and, if you start a free trial, a reminder before it ends. Most are scheduled on your device. A few come from outside it:</p>
+    <p>Notifications are optional. The app uses them for goal celebrations, gentle reminders, waddle pokes and new waddle members, Rookery hypes and cheers, and, if you start a free trial, a reminder before it ends. Most are scheduled on your device. A few come from outside it:</p>
     <ul>
       <li>When someone joins your waddle, our server sends you the notification through Apple's push service.</li>
-      <li>Waddle pokes and Rookery roasts and cheers are sent by our server through Apple's push service, so they arrive even when the app is closed. For this, our server stores your device's push token, your time zone offset (so it can stay quiet at night), and the random IDs of penguins you've blocked, under a random ID made on your phone. When your waddle changes, our server also sends your friends' apps a silent push so they can update.</li>
+      <li>Waddle pokes and Rookery hypes and cheers are sent by our server through Apple's push service, so they arrive even when the app is closed. For this, our server stores your device's push token, your time zone offset (so it can stay quiet at night), and the random IDs of penguins you've blocked, under a random ID made on your phone. When your waddle changes, our server also sends your friends' apps a silent push so they can update.</li>
       <li>A poke's message passes through our server on its way to your friend's phone. In a waddle, it's kept for 2 days so your friend still sees it if the notification doesn't arrive.</li>
     </ul>
     <p>Push tokens are deleted when you turn off Rookery notifications, leave the Rookery, leave all your waddles, or when Apple tells us a token no longer works. You can turn all notifications off anytime in iOS Settings.</p>

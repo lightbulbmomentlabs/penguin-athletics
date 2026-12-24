@@ -143,14 +143,14 @@
 
     <h2>The short version</h2>
     <ul>
-      <li>The app reads your step count from Apple Health. Your step history stays on your device. Your step count leaves it only for races you join and, if you turn on AI lines, for Hype.</li>
+      <li>The app reads your step count from Apple Health. Your step history stays on your device. Step counts leave it only for races you join; for Hype, if you turn on AI lines; and, for Plus members in the Rookery, as a rounded weekly total.</li>
       <li>A few features send a small amount of information off your phone, and only what's listed below:
         <ul>
           <li><strong>Usage stats</strong> (on unless you turn them off): which features you use, to PostHog. Never your steps or health data.</li>
           <li><strong>Ad measurement</strong> (on unless you turn off usage stats): app opens, finishing setup, and trial or subscription starts, to Meta, so we know which of our ads work. Your advertising ID goes too only if you allow tracking when Apple asks.</li>
           <li><strong>Gary's fresh lines</strong> (only if you say yes): rough goal progress, to Anthropic's AI. Hype also sends today's step numbers to our server, and ElevenLabs voices the finished line.</li>
           <li><strong>Races</strong> (only if you join one): your step count for that race, on our server, for the other racers to see.</li>
-          <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, plus your furthest Belly Slide of the day, on our server.</li>
+          <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, plus your furthest Belly Slide of the day, on our server. With Plus, also your week's steps, rounded to the nearest 5,000.</li>
           <li><strong>Waddles</strong> (only if you create or join one): a progress summary, on our server.</li>
           <li><strong>Weather in his sky</strong> (only if you turn it on): your approximate location, to Apple Weather only.</li>
         </ul>
@@ -161,7 +161,7 @@
     <h2>What the app uses, and why</h2>
     <h3>Step count from Apple Health</h3>
     <p>With your permission, the app reads your step count from Apple Health (HealthKit). It doesn't read any other health data. Your steps power the game: your goal, the penguin's mood and form, Aura, streaks, unlocks, expedition progress, and widgets.</p>
-    <p>Your step history stays on your device. Your steps are never used for advertising or marketing, never sold, and never sent to analytics. What can leave your phone is described below: rough goal progress for Gary's lines and today's step numbers for Hype (if you say yes to AI lines), the waddle summary (if you join one), and your step count for races you join.</p>
+    <p>Your step history stays on your device. Your steps are never used for advertising or marketing, never sold, and never sent to analytics. What can leave your phone is described below: rough goal progress for Gary's lines and today's step numbers for Hype (if you say yes to AI lines), the waddle summary (if you join one), your step count for races you join, and a rounded weekly step total for your Rookery rank (if you have Plus and join the Rookery).</p>
 
     <h3>Saving walks to Apple Health</h3>
     <p>If you start a walk in the app and allow it, the walk is saved to Apple Health as a walking workout, with its distance and active energy, so it shows up in Fitness. This is written to Health on your device. We don't receive it.</p>
@@ -214,10 +214,12 @@
       <li>the stickers your penguin has found;</li>
       <li>hypes, high-flippers, bumps, and dances between penguins (who sent which kind to whom, and when), kept for 7 days. These are preset actions, so nobody can type a message. Older versions of the app call hypes “roasts”;</li>
       <li>your furthest Belly Slide of the day, in meters;</li>
+      <li>if you have Plus, your week's steps, rounded to the nearest 5,000 on your phone before they're sent;</li>
       <li>a random ID for your penguin, made from a secret kept in your iCloud Keychain so a new phone keeps the same penguin.</li>
     </ul>
     <p>When you walk your penguin around the ice with the joystick, other people with the Rookery open see it move in real time. To do that, the app sends our server your penguin's spot on the ice (not your real location), the way it's facing, and how fast it's walking, a few times a second, only while the Rookery is open. The server passes it on and doesn't keep it: it's gone when you close the Rookery. Others can tell from this that you're in the app right now.</p>
     <p>Everyone using the app can see your penguin's name, body, and outfit. Names go through a filter, and some are checked by Anthropic's AI, before they're shown. Names that don't pass show as a number instead.</p>
+    <p>With Plus, your rounded weekly steps are used to show you how your week ranks against other penguins. Other people don't see your steps or your rank. Each week's total is deleted after about 8 weeks, or when you leave the Rookery.</p>
     <p>Belly Slide has a daily leaderboard. Your furthest slide shows there with your penguin's name, body, and outfit. To show your friends' slides, the app also sends our server their Rookery IDs, which it uses for that lookup and doesn't keep. Your steps and how many slides you've earned aren't sent. Slides are deleted after about a week, or when you leave the Rookery. If you haven't joined the Rookery, you can still play and nothing goes to the leaderboard.</p>
     <p>If you don't walk for 7 days, your penguin is hidden until you're back. Penguins that haven't been seen for 90 days are deleted. You can leave anytime in Settings, which deletes your penguin from our server.</p>
     <p>If you report a penguin, we store the report (which penguin, when, and a random ID for your install) for up to 60 days so we can review it.</p>

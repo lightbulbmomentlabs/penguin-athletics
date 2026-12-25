@@ -63,7 +63,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [ ] is-30-minutes-of-walking-a-day-enough-for-your-heart | heart | Is 30 minutes of walking a day enough for your heart?
 - [ ] walking-and-hormones-cortisol-insulin-and-more | weight | Walking and hormones: cortisol, insulin, and more
 - [ ] steps-per-day-for-women-whats-realistic | longevity | Steps per day for women: what's realistic?
-- [ ] walking-at-night-safely | basics | Walking at night safely
+- [x] walking-at-night-safely | basics | Walking at night safely
 - [ ] morning-walks-and-mood | mind | Morning walks and mood
 - [ ] does-walking-improve-circulation | heart | Does walking improve circulation?
 - [ ] fasted-walking-does-it-burn-more-fat | weight | Fasted walking: does it burn more fat?

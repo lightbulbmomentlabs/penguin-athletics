@@ -4,7 +4,7 @@ pillar: basics
 description: Adults need 150 minutes of moderate activity a week. Brisk walking counts. Here's how fast to walk, how many steps to aim for, and how to start.
 answer: Adults need at least 150 minutes of moderate activity a week, and brisk walking counts. That's about 30 minutes a day, five days a week, at a pace where you can talk but not sing. If you're starting from zero, any amount helps, so begin small and build up gradually.
 published: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-25
 keywords: walking for beginners, how to start walking for exercise, how much should I walk a day, what is brisk walking, how many steps a day should I walk, walking plan for beginners, walking 30 minutes a day, how to build a walking habit, are step counters accurate, walking safety tips, best shoes for walking, rest days walking
 pose: couch-slumped
 gary: Step one: stand up. Step two: keep doing that, but forward.
@@ -152,7 +152,7 @@ On hot days, the CDC suggests doing outdoor activities during the coolest parts 
 
 ### Walking in the dark
 
-If you walk early or late, make yourself easy to see. The NIDDK recommends wearing a **reflective vest or brightly colored clothing** when it's dark outside [8]. Stick to well-lit routes you know, and keep one earbud out so you can hear traffic.
+If you walk early or late, make yourself easy to see. The NIDDK recommends wearing a **reflective vest or brightly colored clothing** when it's dark outside [8]. Stick to well-lit routes you know, and keep one earbud out so you can hear traffic. For what to wear and how to pick a route, see [how to walk at night safely](/learn/walking-at-night-safely/).
 
 ### Pain and symptoms that mean stop
 

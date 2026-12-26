@@ -6,7 +6,14 @@
   <atom:link href="https://penguinathletics.com/learn/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Evidence-based guides to the health benefits of walking.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Do morning walks improve your mood?</title>
+    <link>https://penguinathletics.com/learn/morning-walks-and-mood/</link>
+    <guid isPermaLink="true">https://penguinathletics.com/learn/morning-walks-and-mood/</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Yes, a morning walk can improve your mood, mostly because walking itself does. In 44 trials, walking reduced depression symptoms in adults. Morning activity is linked to about a 20% lower risk of depression than midday activity in one large study, but trials haven&#x27;t shown that morning exercise beats evening exercise for mood.</description>
+  </item>
   <item>
     <title>Social walking: does walking with friends help more?</title>
     <link>https://penguinathletics.com/learn/social-walking-does-walking-with-friends-help-more/</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://penguinathletics.com/learn/can-walking-reduce-belly-fat/</guid>
     <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
     <description>Yes, a little. In trials where walking was the only change, waist size shrank by about 1.5 cm on average, and reviews show regular aerobic exercise like brisk walking can reduce the deep fat around your organs, sometimes without much weight loss. You can&#x27;t target belly fat with ab exercises, so overall activity and eating habits matter more than any single move.</description>
-  </item>
-  <item>
-    <title>Can walking reduce your risk of stroke?</title>
-    <link>https://penguinathletics.com/learn/can-walking-reduce-your-risk-of-stroke/</link>
-    <guid isPermaLink="true">https://penguinathletics.com/learn/can-walking-reduce-your-risk-of-stroke/</guid>
-    <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-    <description>Probably, yes. In a review of 7 long-term studies, people who walked fastest had a 44% lower risk of stroke than people who walked slowest, and older men who walked more hours each week had fewer strokes. These studies show a strong link rather than proof, but walking also lowers blood pressure, the biggest risk factor for stroke.</description>
   </item>
 </channel>
 </rss>

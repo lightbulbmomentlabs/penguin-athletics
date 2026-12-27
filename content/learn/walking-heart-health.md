@@ -4,7 +4,7 @@ pillar: heart
 description: Walking lowers blood pressure and is linked to about 31% lower cardiovascular disease risk. How much, how fast, and how to start safely.
 answer: Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.
 published: 2026-11-06
-updated: 2026-12-15
+updated: 2026-12-27
 keywords: walking for heart health, is walking good for your heart, walking and heart disease, walking to lower cholesterol, walking and blood pressure, brisk walking heart benefits, how much walking for heart health, walking after a heart attack, walking and resting heart rate, walking for circulation, walking pace and heart disease, cardiac rehab walking
 pose: waddler-hyped
 gary: Your heart has been doing cardio since before you were born. The least you can do is take it outside.
@@ -94,6 +94,8 @@ Your heart is only half the system. Your blood vessels matter just as much.
 When you exercise, including walking, more blood flows through your arteries. Researchers have found that exercise changes blood flow and the pressure on artery walls in ways that can change how arteries work, and even their size and wall thickness [8]. These changes are thought to help explain why active people have lower heart risk [8]. They may affect the build-up of plaque in large arteries and help control blood pressure in smaller ones [8].
 
 Activity also affects the tiniest vessels. The NHLBI notes that capillaries widen with regular activity, so they can deliver more oxygen and carry away waste [1].
+
+For what sitting does to your legs and how short walks help, see [does walking improve circulation?](/learn/does-walking-improve-circulation/)
 
 ### Walking and leg pain from narrowed arteries
 

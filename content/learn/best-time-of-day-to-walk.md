@@ -4,7 +4,7 @@ pillar: basics
 description: The best time to walk is the one you'll stick with. Big studies disagree on morning vs evening, but a walk after meals helps blood sugar.
 answer: There's no single best time. Large studies disagree, linking morning, midday, and evening activity to lower risks, and walking at any time of day is linked to a longer life. If you want a tiebreaker, a 10-minute walk after each meal lowered after-meal blood sugar about 12% more than one daily 30-minute walk in a trial of adults with type 2 diabetes.
 published: 2026-11-13
-updated: 2026-11-19
+updated: 2026-12-28
 keywords: best time of day to walk, best time to walk for health, morning walk vs evening walk, is it better to walk in the morning or evening, walking after meals, walk after dinner blood sugar, does evening walking affect sleep, best time to walk to lose weight, walking in the heat, when should I go for a walk, walking before bed
 pose: waddler-neutral
 gary: The best time to walk was an hour ago. The second best is before you open another app.
@@ -112,7 +112,7 @@ A gentle walk is unlikely to hurt your sleep. Only vigorous exercise ending with
 
 ### Should I walk in the morning on an empty stomach?
 
-The studies here don't answer that directly. If you feel shaky or have diabetes, eat first or ask your doctor what's safe for you.
+You can, but it doesn't seem to lead to more fat loss. See [fasted walking: does it burn more fat?](/learn/fasted-walking-does-it-burn-more-fat/) If you feel shaky, eat first. If you have diabetes or you're pregnant, ask your doctor what's safe for you.
 
 ## Sources
 

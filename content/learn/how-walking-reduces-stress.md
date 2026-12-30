@@ -4,7 +4,7 @@ pillar: mind
 description: Walking can ease stress by calming your body's stress response and giving your mind a break. A 20 to 30 minute walk, ideally somewhere green, is a good start.
 answer: Walking seems to ease stress in a few ways. Regular physical activity reduces psychological distress in trials, and active people tend to have a healthier daily cortisol rhythm. Time outdoors adds to it: in one study, 20 to 30 minutes in nature gave the biggest drop in the stress hormone cortisol for the time spent.
 published: 2026-11-14
-updated: 2026-12-04
+updated: 2026-12-23
 keywords: how does walking reduce stress, walking for stress relief, does walking reduce stress, walking and cortisol, walking to relieve stress, nature walk stress, how long to walk for stress, exercise and stress, walking and mental health, forest bathing stress, stress walk
 pose: waddler-neutral
 gary: Your inbox will still be there in 20 minutes. Sadly. Go anyway.
@@ -42,7 +42,7 @@ Researchers are still working this out. A few explanations have support.
 
 Cortisol is one of your body's main stress hormones. It normally peaks in the morning and falls through the day. A 2023 meta-analysis found that people who were more physically active tended to have a steeper daily drop in cortisol, which is a sign of healthier regulation [4].
 
-The link was small, though, and the authors found some signs of publication bias [4]. They also found no difference in the morning cortisol spike [4]. So this is a clue, not proof that walking resets your hormones.
+The link was small, though, and the authors found some signs of publication bias [4]. They also found no difference in the morning cortisol spike [4]. So this is a clue, not proof that walking resets your hormones. For insulin, estrogen, and more, see [walking and hormones](/learn/walking-and-hormones-cortisol-insulin-and-more/).
 
 ### A smaller reaction when stress hits
 

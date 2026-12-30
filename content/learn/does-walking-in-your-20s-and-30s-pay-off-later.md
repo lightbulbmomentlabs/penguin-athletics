@@ -4,7 +4,7 @@ pillar: longevity
 description: Likely yes. Being fit and active in your 20s and 30s is linked to lower risk of early death and heart disease decades later, plus better midlife memory.
 answer: It likely does. In a U.S. study that followed about 4,800 adults from their 20s, each extra minute women lasted on a treadmill fitness test was linked to a 27% lower risk of dying in midlife. Walking builds that kind of fitness, and staying active through young adulthood is also linked to less weight gain and better memory in your 40s and 50s.
 published: 2026-11-27
-updated: 2026-12-02
+updated: 2026-12-30
 keywords: does walking in your 20s pay off, exercise in your 20s and 30s, benefits of exercise in young adulthood, walking in your 30s, fitness in your 20s and heart health later, does exercise when young help later in life, walking for women in their 20s, walking and long-term health, young adult fitness and longevity, is it worth exercising in your 20s, peak bone mass walking
 pose: waddler-hyped
 gary: Future you is reading this over your shoulder, and they would like you off the couch.
@@ -75,7 +75,7 @@ These results rely on people remembering how active they were decades ago, so th
 Your 20s and 30s bring job changes, moves, late nights, and sometimes a baby. The goal isn't a perfect streak. It's not letting your fitness quietly slide. Try this:
 
 1. **Know the target.** Adults need at least 150 minutes a week of moderate activity, like brisk walking, such as 30 minutes on 5 days [10].
-2. **Attach it to your commute or lunch.** Get off a stop early, walk to grab lunch, or take calls on foot. It's easier to keep a walk you don't have to schedule.
+2. **Attach it to your commute or lunch.** Get off a stop early, walk to grab lunch, or take calls on foot. It's easier to keep a walk you don't have to schedule. (More ideas in [how to fit more steps into a busy day](/learn/how-to-fit-more-steps-into-a-busy-day/).)
 3. **Make some of it brisk.** Brisk walking is the CDC's example of moderate activity, the level that counts toward the guidelines [10].
 4. **Add strength twice a week.** Adults also need muscle-strengthening activity 2 days a week [10], which helps your bones too [8].
 5. **Have a "minimum" walk for chaotic weeks.** A short walk still adds to your weekly minutes, and keeping some of your fitness beats losing all of it [2].

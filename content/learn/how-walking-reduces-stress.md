@@ -4,7 +4,7 @@ pillar: mind
 description: Walking can ease stress by calming your body's stress response and giving your mind a break. A 20 to 30 minute walk, ideally somewhere green, is a good start.
 answer: Walking seems to ease stress in a few ways. Regular physical activity reduces psychological distress in trials, and active people tend to have a healthier daily cortisol rhythm. Time outdoors adds to it: in one study, 20 to 30 minutes in nature gave the biggest drop in the stress hormone cortisol for the time spent.
 published: 2026-11-14
-updated: 2026-12-04
+updated: 2026-12-29
 keywords: how does walking reduce stress, walking for stress relief, does walking reduce stress, walking and cortisol, walking to relieve stress, nature walk stress, how long to walk for stress, exercise and stress, walking and mental health, forest bathing stress, stress walk
 pose: waddler-neutral
 gary: Your inbox will still be there in 20 minutes. Sadly. Go anyway.
@@ -20,7 +20,7 @@ Walking won't fix the thing that's stressing you. But it can change how your bod
 
 The National Institute of Mental Health describes stress as the physical or mental response to an outside cause [1]. It can be a one-time thing or something that keeps happening over a long time [1].
 
-Short bursts of stress can even help, like pushing you to meet a deadline [1]. But when stress and anxiety don't let up, NIMH notes they can affect your sleep and your immune, digestive, heart, and reproductive systems [1]. Long-term stress may also raise your risk of anxiety disorders or depression [1].
+Short bursts of stress can even help, like pushing you to meet a deadline [1]. But when stress and anxiety don't let up, NIMH notes they can affect your sleep and your immune, digestive, heart, and reproductive systems [1]. (Here's what we know about [walking and your immune system](/learn/walking-and-immune-health/).) Long-term stress may also raise your risk of anxiety disorders or depression [1].
 
 That's why having a few reliable ways to bring stress down matters. NIMH lists exercise among the simple things to try when you start to feel overwhelmed [1].
 

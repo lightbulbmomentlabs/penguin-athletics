@@ -76,7 +76,7 @@
           "@type": "ImageObject",
           "url": "https://penguinathletics.com/assets/og-image.jpg?v=4"
         },
-        "dateModified": "2026-11-20"
+        "dateModified": "2026-12-30"
       },
       {
         "@type": "BreadcrumbList",
@@ -136,14 +136,14 @@
     </div>
   </div>
   <div class="wrap prose">
-    <p class="updated">Last updated: December 24, 2026</p>
+    <p class="updated">Last updated: December 30, 2026</p>
 
     <h2>Who we are</h2>
     <p>The Penguin app (“the app”) and this website are published by Lightbulb Moment Labs, Inc. (“we,” “us”). Questions about this policy: <a href="mailto:gary@penguinathletics.com">gary@penguinathletics.com</a>.</p>
 
     <h2>The short version</h2>
     <ul>
-      <li>The app reads your step count from Apple Health. Your step history stays on your device. Step counts leave it only for races you join; for Hype, if you turn on AI lines; and, for Plus members in the Rookery, as a rounded weekly total.</li>
+      <li>The app reads your step count from Apple Health, or from your iPhone's own motion sensors if you choose that instead. Your step history stays on your device. Step counts leave it only for races you join; for Hype, if you turn on AI lines; and, for Plus members in the Rookery, as a rounded weekly total.</li>
       <li>A few features send a small amount of information off your phone, and only what's listed below:
         <ul>
           <li><strong>Usage stats</strong> (on unless you turn them off): which features you use, to PostHog. Never your steps or health data.</li>
@@ -152,14 +152,15 @@
           <li><strong>Races</strong> (only if you join one): your step count for that race, on our server, for the other racers to see.</li>
           <li><strong>The Rookery</strong> (only if you join): your penguin's name and look, plus your furthest Belly Slide of the day, on our server. With Plus, also your week's steps, rounded to the nearest 5,000.</li>
           <li><strong>Waddles</strong> (only if you create or join one): a progress summary, on our server.</li>
-          <li><strong>Weather in his sky</strong> (only if you turn it on): your approximate location, to Apple Weather only.</li>
+          <li><strong>Friend codes</strong> (only if you share or use one): the code and who invited whom, by random ID, on our server.</li>
+          <li><strong>Weather on the ice</strong> (only if you turn it on): your approximate location, to Apple Weather only.</li>
         </ul>
       </li>
       <li>No accounts and no ads in the app. We never sell your data, and your steps and health data are never used for advertising.</li>
     </ul>
 
     <h2>What the app uses, and why</h2>
-    <h3>Step count from Apple Health</h3>
+    <h3>Your step count</h3>
     <p>With your permission, the app reads your step count from Apple Health (HealthKit). It doesn't read any other health data. Your steps power the game: your goal, the penguin's mood and form, Aura, streaks, unlocks, expedition progress, and widgets.</p>
     <p>Your step history stays on your device. Your steps are never used for advertising or marketing, never sold, and never sent to analytics. What can leave your phone is described below: rough goal progress for Gary's lines and today's step numbers for Hype (if you say yes to AI lines), the waddle summary (if you join one), your step count for races you join, and a rounded weekly step total for your Rookery rank (if you have Plus and join the Rookery).</p>
 
@@ -167,7 +168,7 @@
     <p>If you start a walk in the app and allow it, the walk is saved to Apple Health as a walking workout, with its distance and active energy, so it shows up in Fitness. This is written to Health on your device. We don't receive it.</p>
 
     <h3>Motion &amp; Fitness</h3>
-    <p>During a walk, and to keep your count fresh between Health updates, the app reads your iPhone's step count from its motion sensors (Core Motion). This stays on your device.</p>
+    <p>If you choose <strong>Use my iPhone instead</strong> of Apple Health, the app counts your steps with your iPhone's motion sensors (Core Motion), including the last 7 days your iPhone already counted. With Apple Health connected, it uses them during a walk and to keep your count fresh between Health updates. These steps are treated the same way as steps from Apple Health: your history stays on your device, and they're never used for advertising.</p>
 
     <h3>Usage stats (PostHog)</h3>
     <p>To learn which features people use and where the app gets confusing, the app sends usage events to PostHog, an analytics service that processes the data for us. An event is something like “finished setup,” “opened the Locker,” “started a walk,” or “started a free trial.” Each event includes:</p>
@@ -199,7 +200,7 @@
       <li>where you are on your expedition;</li>
       <li>the penguin names and rough goal progress of up to three waddle friends;</li>
       <li>the last few lines he said, so he doesn't repeat himself;</li>
-      <li>if Weather in his sky is on, the kind of weather where you are (like “rain”) and whether it's very hot or cold. Never your location;</li>
+      <li>if Weather on the ice is on, the kind of weather where you are (like “rain”) and whether it's very hot or cold. Never your location;</li>
       <li>for Roast Me and Hype, a rough sense of your recent walking: whether you walked more or less than last week, whether a goal streak just ended, how often you hit your goal, and whether you mostly walk in the morning, midday, evening, or late at night;</li>
       <li>for Hype, also today's step count, steps left, goal, streak, and this week's change.</li>
     </ul>
@@ -224,9 +225,9 @@
     <p>If you don't walk for 7 days, your penguin is hidden until you're back. Penguins that haven't been seen for 90 days are deleted. You can leave anytime in Settings, which deletes your penguin from our server.</p>
     <p>If you report a penguin, we store the report (which penguin, when, and a random ID for your install) for up to 60 days so we can review it.</p>
 
-    <h3>Weather in his sky (optional, off until you turn it on)</h3>
-    <p>If you turn on <strong>Weather in his sky</strong>, the app uses your device's approximate location (about city level; it asks for Precise Location off) to get the current weather from Apple Weather (WeatherKit), only while the app is open. Rain, snow, or sunshine then shows up in the app and its widgets. Your location goes only to Apple to look up the weather. We never receive it, and the app doesn't store it.</p>
-    <p>The app keeps only the kind of sky (for example “rain”) and whether it's very hot or cold, for a few hours. With <strong>Fresh lines from AI</strong> on, those two words can go to our line server so Gary can talk about the weather. Never your location or the exact temperature. Turn it off anytime in Settings › Weather in his sky, or turn off location for the app in iOS Settings. Weather data is provided by Apple Weather; see Settings in the app for its data sources.</p>
+    <h3>Weather on the ice (optional, off until you turn it on)</h3>
+    <p>If you turn on <strong>Weather on the ice</strong>, the app uses your device's approximate location (about city level; it asks for Precise Location off) to get the current weather from Apple Weather (WeatherKit), only while the app is open. Rain, snow, or sunshine then shows up in the app and its widgets. Your location goes only to Apple to look up the weather. We never receive it, and the app doesn't store it.</p>
+    <p>The app keeps only the kind of sky (for example “rain”) and whether it's very hot or cold, for a few hours. With <strong>Fresh lines from AI</strong> on, those two words can go to our line server so Gary can talk about the weather. Never your location or the exact temperature. Turn it off anytime in Settings › Weather on the ice, or turn off location for the app in iOS Settings. Weather data is provided by Apple Weather; see Settings in the app for its data sources.</p>
 
     <h3>Things you enter and progress the app works out</h3>
     <p>Your penguin's name, goal, tone, rest days, Aura, streaks, unlocks, expedition progress, and history are stored on your device, including in storage shared with the app's widgets. They may be included in your device backups, depending on your settings.</p>
@@ -265,6 +266,9 @@
     <h3>A random install ID</h3>
     <p>The app makes a random ID when it's installed and sends it with requests to our server, so we can apply daily limits and stop abuse. It isn't linked to you, your Apple ID, or your device's advertising ID.</p>
 
+    <h3>Friend codes (only if you share or use one)</h3>
+    <p>If you share your friend code or use someone else's, our server stores the code, a random referral ID for each of you, who invited whom and when, any free months earned, and the RevenueCat app user IDs the months go to. To stop one phone claiming twice, we check a token from Apple's DeviceCheck. It doesn't identify you. We keep these records so a code only counts once.</p>
+
     <h3>Purchases</h3>
     <p>Penguin Plus is bought through Apple, and Apple processes the payment. We use RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous app user ID and your purchase history from Apple, never your payment details. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> for details.</p>
 
@@ -272,7 +276,7 @@
     <ul>
       <li><strong>PostHog</strong> collects usage stats (unless you turn them off).</li>
       <li><strong>Meta</strong> measures which of our ads work (unless you turn off usage stats).</li>
-      <li><strong>Cloudflare</strong> hosts our server (Gary's line server, the Rookery, waddles, races, and push notifications). It may keep standard request logs, such as IP addresses, for security and operations.</li>
+      <li><strong>Cloudflare</strong> hosts our server (Gary's line server, the Rookery, waddles, races, friend codes, and push notifications). It may keep standard request logs, such as IP addresses, for security and operations.</li>
       <li><strong>Anthropic</strong> writes Gary's fresh lines (if you say yes) and helps check Rookery names.</li>
       <li><strong>ElevenLabs</strong> turns Hype's written lines into speech (if you say yes to AI lines).</li>
       <li><strong>RevenueCat</strong> manages subscriptions.</li>
@@ -301,7 +305,7 @@
       <li><strong>Usage stats:</strong> Settings › Share usage stats. Turning it off stops all analytics events, to PostHog and to Meta.</li>
       <li><strong>Tracking:</strong> iOS Settings › Privacy &amp; Security › Tracking › Penguin.</li>
       <li><strong>Fresh lines from AI:</strong> Settings › Fresh lines from AI.</li>
-      <li><strong>Weather:</strong> Settings › Weather in his sky, or Location in iOS Settings › Privacy &amp; Security › Location Services › Penguin.</li>
+      <li><strong>Weather:</strong> Settings › Weather on the ice, or Location in iOS Settings › Privacy &amp; Security › Location Services › Penguin.</li>
       <li><strong>Rookery:</strong> Settings › Show my penguin in the Rookery. Turning it off deletes your penguin from our server.</li>
       <li><strong>Reset:</strong> Settings › Reset everything clears his progress on your phone, removes your penguin from the Rookery, and gives you a new analytics ID. Your Apple Health data is untouched.</li>
       <li><strong>Waddles:</strong> leaving a waddle, or being removed, deletes your summary from it. Closing your own waddle deletes it for everyone, with its members, invite link, and pokes.</li>

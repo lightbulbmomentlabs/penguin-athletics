@@ -4,6 +4,7 @@ pillar: mind
 description: Yes, it can. A review of 26 trials found regular walking eased anxiety symptoms in adults. Here's how much, how often, and how to use a walk when anxious.
 answer: Yes, for many people it helps. A 2024 review of 26 trials in adults found that regular walking reduced anxiety symptoms compared with doing nothing, and a single bout of exercise can bring a small short-term drop too. Walking works best alongside therapy or medication when you need them, not instead of them.
 published: 2026-11-06
+updated: 2026-12-31
 keywords: does walking help anxiety, walking for anxiety, can walking reduce anxiety, exercise for anxiety, walking and mental health, how long to walk for anxiety, nature walk anxiety, walking when anxious, does exercise help anxiety, best exercise for anxiety, walking for stress relief
 pose: couch-resting
 gary: Doomscrolling isn't cardio. I checked.
@@ -86,7 +87,7 @@ When anxiety spikes, a walk can be a simple thing to reach for. Try this:
 2. **Let your body set the pace at first.** If your heart is already pounding, start slow. You can speed up once you settle in.
 3. **Notice what's around you.** Name a few things you can see or hear. It gives your attention somewhere to go besides your thoughts.
 4. **Head for green if you can.** A park or a tree-lined street may give you a little extra lift [6][7].
-5. **Leave the scroll behind.** Put your phone in your pocket, or play music or a podcast you find calming.
+5. **Leave the scroll behind.** Put your phone in your pocket, or play music or a podcast you find calming. (Here's [what a phone-free walk does after too much screen time](/learn/walking-and-screen-time-a-reset-for-your-brain/).)
 6. **Make it a routine, not just a rescue.** Regular walks are where most of the evidence is [1]. A daily walk at the same time is easier to keep than one you only take in a crisis.
 7. **Track your streak.** A walking app or step counter makes small wins easy to see, which can help on days when motivation is low.
 

@@ -4,7 +4,7 @@ pillar: mind
 description: Walking can ease depression and anxiety symptoms, lift your mood, and help you sleep. What the research shows, how fast it works, and how to start.
 answer: Walking is good for your mental health. A 2024 review of 75 trials found that walking reduced symptoms of depression and anxiety in adults, and people who move more tend to have a lower risk of depression. Walking works best alongside therapy or medication when you need them, not instead of them.
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-31
 keywords: walking and mental health, does walking help depression, walking for anxiety, walking for stress, walking and mood, walking and sleep, nature walk mental health, how much walking for depression, steps and depression, walking for creativity, benefits of walking for the brain
 pose: couch-resting
 gary: Your feed will still be a mess in 20 minutes. Go walk first, then doomscroll with a clearer head.
@@ -101,6 +101,8 @@ The boost carried over when people sat down again after walking [9]. Walking out
 The Physical Activity Guidelines report that a single session of moderate-to-vigorous activity can improve some thinking skills right away [1]. Regular activity is linked to better executive function, the set of skills you use to plan, organize, and stay on task [1].
 
 For memory, one well-known trial followed 120 older adults [10]. Aerobic exercise training increased the size of the hippocampus, a brain area important for memory, by 2% [10]. That growth came with better spatial memory [10]. The study tested aerobic exercise for older adults, so the results may not apply to everyone.
+
+Feeling foggy after a day of screens? See [whether a walk can reset your brain after too much screen time](/learn/walking-and-screen-time-a-reset-for-your-brain/).
 
 ## Does it matter where and with whom you walk?
 

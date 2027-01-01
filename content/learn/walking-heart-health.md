@@ -4,7 +4,7 @@ pillar: heart
 description: Walking lowers blood pressure and is linked to about 31% lower cardiovascular disease risk. How much, how fast, and how to start safely.
 answer: Walking is one of the best-studied ways to help your heart. In trials it lowered systolic blood pressure by about 4 mmHg, and in long-term studies people who walked the most had about 31% lower risk of cardiovascular disease than people who walked the least. Aim for about 150 minutes a week at a brisk pace, and start smaller if you need to.
 published: 2026-11-06
-updated: 2026-12-15
+updated: 2027-01-01
 keywords: walking for heart health, is walking good for your heart, walking and heart disease, walking to lower cholesterol, walking and blood pressure, brisk walking heart benefits, how much walking for heart health, walking after a heart attack, walking and resting heart rate, walking for circulation, walking pace and heart disease, cardiac rehab walking
 pose: waddler-hyped
 gary: Your heart has been doing cardio since before you were born. The least you can do is take it outside.
@@ -107,7 +107,7 @@ If you have PAD, ask your doctor about a supervised exercise program. Don't try 
 
 The CDC recommends that adults get **150 minutes a week** of moderate activity, such as brisk walking [10]. That's about 30 minutes a day, five days a week. The CDC also recommends muscle-strengthening activity on at least 2 days a week [10].
 
-Here's the good news. You don't have to do it all at once. The CDC says you can spread your activity across the week and break it into smaller chunks [10]. Two 15-minute walks count. So do three 10-minute walks.
+Here's the good news. You don't have to do it all at once. The CDC says you can spread your activity across the week and break it into smaller chunks [10]. Two 15-minute walks count. So do three 10-minute walks. For what the research says about even shorter ones, see [do short walks count for heart health?](/learn/do-short-walks-count-for-heart-health/)
 
 The CDC also says some physical activity is better than none [10]. The step studies back this up: benefits started well below the famous 10,000-step mark [7].
 

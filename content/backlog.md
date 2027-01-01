@@ -70,7 +70,7 @@ mainly at older adults or late-life conditions was dropped on 2026-11-23.
 - [ ] walking-and-immune-health | longevity | Walking and immune health
 - [ ] how-to-fit-more-steps-into-a-busy-day | basics | How to fit more steps into a busy day
 - [ ] walking-and-screen-time-a-reset-for-your-brain | mind | Walking and screen time: a reset for your brain
-- [ ] do-short-walks-count-for-heart-health | heart | Do short walks count for heart health?
+- [x] do-short-walks-count-for-heart-health | heart | Do short walks count for heart health?
 - [ ] walking-with-weights-worth-it | weight | Walking with weights: worth it?
 - [ ] how-much-walking-offsets-sitting-all-day | longevity | How much walking offsets sitting all day?
 - [ ] walking-with-a-desk-job | basics | Walking with a desk job

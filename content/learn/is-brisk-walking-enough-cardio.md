@@ -4,7 +4,7 @@ pillar: heart
 description: Yes. Brisk walking (2.5 mph or faster) counts as moderate cardio, and 150 minutes a week meets the U.S. guideline. Here's how to tell you're going fast enough.
 answer: Yes, for most people brisk walking is real cardio. The CDC counts walking at 2.5 miles per hour or faster as moderate-intensity activity, and 150 minutes a week of it meets the adult guideline. In trials, regular walking raised fitness and lowered blood pressure, so you don't need to run to get heart benefits.
 published: 2026-11-25
-updated: 2026-12-08
+updated: 2027-01-01
 keywords: is brisk walking enough cardio, is walking cardio, does walking count as cardio, brisk walking pace, how fast is brisk walking, brisk walking vs running, how much walking for cardio, walking cardio benefits, steps per minute brisk walk, is walking enough exercise, talk test walking, 150 minutes of walking a week
 pose: waddler-hyped
 gary: Cardio doesn't have to mean suffering. It just has to mean leaving the couch.
@@ -109,7 +109,7 @@ For meeting the weekly guideline, yes. You need about twice as many minutes of m
 
 ### Do short walks count?
 
-Yes. The CDC says you can break your activity into smaller chunks across the week [2].
+Yes. The CDC says you can break your activity into smaller chunks across the week [2]. See [do short walks count for heart health?](/learn/do-short-walks-count-for-heart-health/)
 
 ### Does slow walking help at all?
 
